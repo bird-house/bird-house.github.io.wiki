@@ -6,7 +6,7 @@ bird-house is a framework to support the deployment and use of OGC WPS processin
 ## Documentation Index
 
 
-* [Overview](./Overview) and [Architecture]/(./Architecture)
+* [Overview](./Overview) and [Architecture](./Architecture)
 * [Installation](./Installation) process
 * [Roadmap](./Roadmap)
 * [Adding new processing functionality](./NewProcessing)
