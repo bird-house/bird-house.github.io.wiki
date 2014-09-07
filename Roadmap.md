@@ -1,22 +1,35 @@
-**Current status: pre-version 1.0 / testing **
-included functionality
+## Milestone Livermore, December 2014:
+
+Stabilized release (0.2.x) for users including:
+
+* updated Sphinx based documentation available on GitHub/readthedocs 
+* unit and functional tests for UI and processes
+* improved UI
+* first steps to WPS security and parallel processing
+* IPython Notebook integration (for internal use)
+* ...
+
+## Milestone Utrecht, October 2014 
+
+Initial release (0.2.x) ready for users, including the following features:
+
+* installation from GitHub 
+* updated installation documentation 
+* ...
+
+## Milestone Paris, September 2014
+
 * Phoenix GUI interface with ESGF faceted search
-* pyWPS based processing backend
-* thredds WMS service
-* OGC CSW catalog
+* PyWPS based processing backend
+* WMS service included in Thredds
+* OGC CSW catalog service for published results and OGC WPS services
+* ESGF data access with wget and OpenID
+* Caching of accessed files from ESGF Nodes and Catalog Service
 * .. 
 
-## Current version: 
+## Hot topics
 
-First stable release (1.0) is expected in Oktober 2014, including the following features:
-- installation from github 
-- .. 
-
-
-## Future versions:
-
-Version 1.1 (December 2014)
-- improved documentation (including first sphinx based auto-generated documentation)
-
-
-## Priorities 
+* WPS security
+* Processing on multiple nodes
+* Testing environment for WPS processes with unit tests and iPython Notebook
+* ...
