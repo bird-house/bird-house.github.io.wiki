@@ -8,3 +8,5 @@
 Single Machine
 
 Multiple WPS based backends
+
+Using salt with github for automatic deployment.
