@@ -21,10 +21,11 @@ Initial release (0.2.x) ready for users, including the following features:
 
 * Phoenix GUI interface with ESGF faceted search
 * PyWPS based processing backend
-* WMS service included in Thredds
+* WMS service (inculded in Thredds) for visualisation of NetCDF files
 * OGC CSW catalog service for published results and OGC WPS services
 * ESGF data access with wget and OpenID
 * Caching of accessed files from ESGF Nodes and Catalog Service
+* WPS processes: cdo, climate-indices, ensemble data visualisation, demo processes, ...
 * .. 
 
 ## Hot topics
