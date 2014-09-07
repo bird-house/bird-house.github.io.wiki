@@ -26,7 +26,7 @@ Initial release (0.2.x) ready for users, including the following features:
 * ESGF data access with wget and OpenID
 * Caching of accessed files from ESGF Nodes and Catalog Service
 * WPS processes: cdo, climate-indices, ensemble data visualisation, demo processes, ...
-* .. 
+* Installation based on anaconda and buildout 
 
 ## Hot topics
 
