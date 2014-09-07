@@ -1,4 +1,4 @@
-## Milestone Livermore, December 2014:
+## Milestone Livermore, December 2014
 
 Minor release (0.2.x) for users including:
 
