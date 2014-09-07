@@ -1,18 +1,16 @@
+# Welcome to the Birdhouse Wiki
 
-# Welcome to the bird-house Wiki
-
-bird-house is a framework to support the deployment and use of OGC WPS processing functionality especially in the context of climate data praocessing. It is built based on widly used open source components, integrating these components in a flexible installation and configuration process.
+Birdhouse is a collection of OGC Web Processing Service (WPS) related components to support data processing in the climate science community. The aim of Birdhouse is to make the usage of WPS easy. It provides the web user-interface Phoenix to execute processes on available WPS servers. The Malleefowl component has some supporting WPS processes to provide access to climate data services like ESGF. Birdhouse supports workflows based on the Restflow workflow engine to chain WPS processes. The installation and configuration of the components is made with the anaconda package manager and Buildout application build tool. Birdhouse components are written in Python. Most of the OGC related software comes from the geopython project.
 
 
 # Documentation Index
 
-
-* [Bird-house Overview](./Overview) and [Architecture](./Architecture)
-* [Bird-house Installation](./Installation) process
-* [Bird-house Roadmap](./Roadmap)
+* [Overview](./Overview) and [Architecture](./Architecture)
+* [Installation](./Installation) 
+* [Roadmap](./Roadmap)
 * [Related approaches](./Related)
 
-## Extending Bird-house 
+## Extending Birdhouse 
 
-* [Adding new processing functionality](./NewProcessing)
+* [Adding new WPS processes](./NewProcessing)
 * ...
