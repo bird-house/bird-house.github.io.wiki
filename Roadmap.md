@@ -27,6 +27,8 @@ Initial release (0.2.x) ready for users, including the following features:
 * Caching of accessed files from ESGF Nodes and Catalog Service
 * WPS processes: cdo, climate-indices, ensemble data visualisation, demo processes
 * Installation based on anaconda and buildout 
+* buildout recipes (birdhousebuilder) available on PyPI to simplify installation and configuration of multiple WPS server
+* moved source code and documentation to Birdhouse on GitHub
 
 ## Hot topics
 
