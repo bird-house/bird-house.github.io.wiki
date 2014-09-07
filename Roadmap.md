@@ -1,6 +1,6 @@
 ## Milestone Livermore, December 2014:
 
-Stabilized release (0.2.x) for users including:
+Minor release (0.2.x) for users including:
 
 * updated Sphinx based documentation available on GitHub/readthedocs 
 * unit and functional tests for UI and processes
@@ -32,4 +32,5 @@ Initial release (0.2.x) ready for users, including the following features:
 * WPS security
 * Processing on multiple nodes
 * Testing environment for WPS processes with unit tests and iPython Notebook
+* Integration of additional data sources (CERA climate database, OGC data services like WCS and SOS, ...)
 * ...
