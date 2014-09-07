@@ -3,6 +3,6 @@
 bird-house is composed of the following parts:
 
 * Phoenix: the graphical frontend 
-* maneefowl: 
+* Malleefowl: WPS service using PyWPS
 * ...
 * A buildout based installation system based on a set of component installation "recipes"
