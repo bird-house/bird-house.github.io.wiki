@@ -2,7 +2,8 @@
 
 Planing of next VC:
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
-* Vote for next date: [Doodle](http://doodle.com/poll/e9nb55gcf8sft7fy)
+* Please vote for next date: [Doodle](http://doodle.com/poll/e9nb55gcf8sft7fy)
+* Check time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
 
 Previous meetings:
 * [Birdhouse VC (2017-07-06)](./Meeting-2017-07-06)
