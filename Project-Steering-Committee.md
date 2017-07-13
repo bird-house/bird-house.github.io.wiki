@@ -1,6 +1,6 @@
 In accordance with [RFC1](./rfc-1),
 the authoritative and current PSC membership list is maintained at
-[https://github.com/bird-house/bird-house.github.io/wiki](https://github.com/bird-house/bird-house.github.io/wiki)
+https://github.com/bird-house/bird-house.github.io/wiki/Project-Steering-Committee
 
 Members are (in alphabetical order):
 
