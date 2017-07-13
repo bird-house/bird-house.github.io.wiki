@@ -4,8 +4,10 @@ https://github.com/bird-house/bird-house.github.io/wiki/Project-Steering-Committ
 
 Members are (in alphabetical order):
 
-Name | GitHub ID
------| ---------
-Carsten Ehbrecht | @cehbrecht
-Nils Hempelmann | @nilshempelmann
-Stephan Kindermann | @stephank16
+Name | Institute | GitHub ID
+-----| --------- | ---------
+Carsten Ehbrecht | DKRZ, Hamburg | @cehbrecht
+Nils Hempelmann | GIZ, Cameroon | @nilshempelmann
+David Huard | Ouranos, Québec, Canada | @huard
+Stephan Kindermann | DKRZ, Hamburg | @stephank16
+Ben Koziol | University of Colorado | @bekozi
