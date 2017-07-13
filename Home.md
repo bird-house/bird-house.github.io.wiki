@@ -17,7 +17,7 @@ This Wiki provides an area for supporting information that frequently changes li
 ## Development
 
 * Release Plans
-* [Project Governance](./Governance)
+* [Project Governance / Oversight](./Governance)
 
 ## Links
 
