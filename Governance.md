@@ -8,5 +8,5 @@ The Birdhouse project will be governed with the following approach:
 
 ## Project Governance
 
-* [Project Steering Committee (PSC)](./Project-Steering-Committee)
+* [Project Steering Committee (PSC)](./psc)
 * [Request for Comments (RFC)](./Request-for-Comments)
