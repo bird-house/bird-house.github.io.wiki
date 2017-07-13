@@ -8,3 +8,7 @@ Read the documentation on [Birdhouse](http://bird-house.github.io/) to get start
 # Community
 
 * [Meetings](./Meetings)
+
+# Governance
+
+* [Project Steering Committee (PSC)](./Project-Steering-Committee)
