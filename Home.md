@@ -5,7 +5,7 @@ components to support data processing in the climate science community.
 
 * Homepage: http://bird-house.github.io/
 * Documentation: http://birdhouse.readthedocs.io/en/latest/
-* Getting involved: http://birdhouse.readthedocs.io/en/latest/contributing.html 
+* Getting involved: http://birdhouse.readthedocs.io/en/latest/contributing.html
 
 This Wiki provides an area for supporting information that frequently changes like meetings and governance.
 
@@ -14,10 +14,10 @@ This Wiki provides an area for supporting information that frequently changes li
 * [Meetings](./Meetings)
 * [Code Sprints](./Code-Sprints)
 
-## Governance
+## Development
 
-* [Project Steering Committee (PSC)](./Project-Steering-Committee)
-* [Request for Comments (RFC)](./Request-for-Comments)
+* Release Plans
+* [Project Governance](./Governance)
 
 ## Links
 
