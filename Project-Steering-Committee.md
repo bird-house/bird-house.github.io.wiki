@@ -4,6 +4,8 @@ the authoritative and current PSC membership list is maintained at
 
 Members are (in alphabetical order):
 
-Carsten Ehbrecht    | @cehbrecht
-Nils Hempelmann     | @nilshempelmann
-Stephan Kindermann  | @stephank16
+Name | GitHub ID
+-----| ---------
+Carsten Ehbrecht | @cehbrecht
+Nils Hempelmann | @nilshempelmann
+Stephan Kindermann | @stephank16
