@@ -4,6 +4,10 @@
 * Please vote for next date: [Doodle](http://doodle.com/poll/e9nb55gcf8sft7fy)
 * Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
 
+## Next Meeting
+
+[VC at 2017-10-12](./Meeting-2017-10-12)
+
 ## Previous meetings
 
 * [VC at 2017-07-06](./Meeting-2017-07-06)
