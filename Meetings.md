@@ -8,10 +8,12 @@
 
 ## Next Meeting
 
-[VC at 2017-10-12](./Meeting-2017-10-12)
+To be convened. 
+
 
 ## Previous meetings
 
+* [VC at 2017-10-12](./Meeting-2017-10-12)
 * [VC at 2017-07-06](./Meeting-2017-07-06)
 * [VC at 2017-05-04](./Meeting-2017-05-04)
 * [VC at 2017-02-23](./Meeting-2017-02-23)
