@@ -13,7 +13,7 @@ Next VC in week of 11-22 Dec
 
 To be convened.
 
-[Community](http://birdhouse.readthedocs.io/en/latest/community.html)
+[Mailing List and Chat](http://birdhouse.readthedocs.io/en/latest/community.html)
 
 ## Previous meetings
 
