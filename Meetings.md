@@ -4,6 +4,7 @@
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
 * Please vote for next date: [Doodle](https://doodle.com/poll/k67zqmrqmwus5uyk)
 * Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
+* Mailing List and Chat: [Community](http://birdhouse.readthedocs.io/en/latest/community.html)
 
 ## Next Meeting
 
@@ -12,8 +13,6 @@ Next VC in week of 11-22 Dec
 [Current Action Items](https://github.com/bird-house/bird-house.github.io/wiki/Meeting-2017-10-12#action-items)
 
 To be convened.
-
-[Mailing List and Chat](http://birdhouse.readthedocs.io/en/latest/community.html)
 
 ## Previous meetings
 
