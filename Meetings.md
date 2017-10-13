@@ -7,8 +7,9 @@
 
 ## Next Meeting
 
-To be convened. 
+Next VC in week of 11-22 Dec
 
+To be convened.
 
 ## Previous meetings
 
