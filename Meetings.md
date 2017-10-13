@@ -1,10 +1,9 @@
-<!---
+
 ## Planing of next Video Conference
 
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
-* Please vote for next date: [Doodle](http://doodle.com/poll/e9nb55gcf8sft7fy)
+* Please vote for next date: [Doodle](https://doodle.com/poll/k67zqmrqmwus5uyk)
 * Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
--->
 
 ## Next Meeting
 
