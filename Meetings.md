@@ -9,6 +9,8 @@
 
 Next VC in week of 11-22 Dec
 
+[Current Action Items](https://github.com/bird-house/bird-house.github.io/wiki/Meeting-2017-10-12#action-items)
+
 To be convened.
 
 ## Previous meetings
