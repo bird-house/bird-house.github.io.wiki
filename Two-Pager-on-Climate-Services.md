@@ -1,5 +1,8 @@
 Basic explanation of how we think birdhouse and WPS services in general can play a meaningful role in the development and delivery of climate services worldwide.
 
+Targeted audience: funders? programmers? climate service providers? civil servants? climate scientists?
+
+
 ## Brainstorming ideas
 
 * Science progresses through increased specialization, which at the same time creates obstacle for collaboration. There is a need for improved mechanisms facilitating collaboration. 
@@ -10,6 +13,8 @@ Basic explanation of how we think birdhouse and WPS services in general can play
 * Many countries are in the process of developing national _virtual labs_ as a mechanism to support and boost research output. If these labs were interoperable it could open the door to large scale international collaboration. 
 * It is unrealistic to think that researchers could all use the same data format and programming language. What is needed is a common, shared interface, linking different hardware and software platforms. 
 * Data providers are nowadays limited by bandwidth. It would thus make sense for them to allow computation on-site that reduce the amount of data transferred to users. 
+* The text should probably include a "Who we are" section. 
+* The text should probably include a section on OGC standards.
 
 
 ## Visual
@@ -18,4 +23,5 @@ Basic explanation of how we think birdhouse and WPS services in general can play
   * Climate data provider + subsetter service
   * Remote sensing data provider + interpretation service + subsetter service
   * Climate service provider + future projections combining climate and remote sensing data
+  * User in developing country
  
