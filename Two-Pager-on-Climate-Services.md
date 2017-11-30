@@ -1,0 +1,1 @@
+Basic explanation of how we think birdhouse and WPS services in general can play a meaningful role in the development and delivery of climate services worldwide.
