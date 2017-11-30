@@ -33,10 +33,25 @@ Basic explanation of how we think birdhouse and WPS services in general can play
 * An International Architecture for Climate Service Development and Delivery
 
 ## Context
-How climate services are offered now. 
-What challenges they face.
-What is the business as usual scenario for future climate services development.
+* What are climate services
+* How climate services are offered now
+* What challenges they face
 
-## Vision
+## Where are the new developments
+* ESGF efforts to offer services along with data
+* EO Datacubes by remote data providers
+* Big data analytics by FANG
+* Future climate services will probably have to integrate all this stuff 
+
+## Challenges
+* No one will be able to master all the tools required to deliver advanced climate services
+* We need to develop a collaborative model that can leverage the specialized expertise of specialists around the world. 
+* Climate services need to be grounded in user needs, so a "push" model doesn't work. People close to users need to be involved in the design of climate services. (cue co-x buzzwords)
+
+## Our vision
+* Use of standards to expose data and specialized services
+* Interconnect multiple service providers through standards
+* Abstract technical and scientific complexity
+* Create a competitive/collaborative market for ideas, products and services, mixing the public and private sector. 
 
 ## Who we are (side-box)
