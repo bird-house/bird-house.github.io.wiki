@@ -2,6 +2,14 @@ Basic explanation of how we think birdhouse and WPS services in general can play
 
 ## Brainstorming ideas
 
+* Science progresses through increased specialization, which at the same time creates obstacle for collaboration. There is a need for improved mechanisms facilitating collaboration. 
 * Climate services are very often multidisciplinary, for example the impacts of climate change on forest fires. The infrastructure delivering those services should thus facilitate transdisciplinary collaborations.
 * A lot of time is dedicated to the development of climate services, yet their application often only targets a few regions due to time and budget constraints. An infrastructure that would automate _production_ would unlock reuse by others and accelerate truly innovative R&D. 
 * Delivering climate services requires expertise and computational infrastructure (mostly bandwidth & storage), limiting its use by the developing countries that often need it the most. A climate service architecture that binds "local problem definition" with international capacity for problem solving would level the playing field.
+* The Paris Agreement requires developed countries to support developing countries in their adaptation to climate change.
+* Many countries are in the process of developing national _virtual labs_ as a mechanism to support and boost research output. If these labs were interoperable it could open the door to large scale international collaboration. 
+* It is unrealistic to think that researchers could all use the same data format and programming language. What is needed is a common, shared interface, linking different hardware and software platforms. 
+
+
+
+## Visual
