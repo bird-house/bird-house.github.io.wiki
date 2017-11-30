@@ -1,7 +1,8 @@
 Basic explanation of how we think birdhouse and WPS services in general can play a meaningful role in the development and delivery of climate services worldwide.
 
-Targeted audience: funders? programmers? climate service providers? civil servants? climate scientists?
+**Targeted audience:** funders? programmers? climate service providers? civil servants? climate scientists?
 
+**Objective:** share our vision? get support? draw collaborators?
 
 ## Brainstorming ideas
 
@@ -26,4 +27,16 @@ Targeted audience: funders? programmers? climate service providers? civil servan
   * Remote sensing data provider + interpretation service + subsetter service
   * Climate service provider + future projections combining climate and remote sensing data
   * User in developing country
- 
+
+# Title
+* The IT Landscape for Climate Services
+* An International Architecture for Climate Service Development and Delivery
+
+## Context
+How climate services are offered now. 
+What challenges they face.
+What is the business as usual scenario for future climate services development.
+
+## Vision
+
+## Who we are (side-box)
