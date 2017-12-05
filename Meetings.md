@@ -9,7 +9,7 @@
 -->
 ## Next Meeting
 
-Next VC at [19th December 2017](./Meeting-2017-12-19)
+Next VC at [Tuesday 19 December 2017 1500h UTC](./Meeting-2017-12-19)
 
 <!--
 [Current Action Items](https://github.com/bird-house/bird-house.github.io/wiki/Meeting-2017-10-12#action-items)
