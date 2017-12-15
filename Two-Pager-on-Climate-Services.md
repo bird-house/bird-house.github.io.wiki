@@ -47,6 +47,30 @@ The challenge these climate service specialists face amounts to condensing huge 
 
 The [Open Geospatial Consortium](www.opengeospatial.org) is a consortium of over 500 hundred companies, government agencies and universities working together to reach consensus on web standards. Adherence to standards facilitate the reuse of software and the interoperability of systems, no matter the technology behind. One such standard called Web Processing Services (WPS) describes how requests to and responses from web servers should be constructed to process geospatial data. This allows service providers to develop algorithms using their favorite hardware and software, and then wrap it inside a WPS layer to offer it to the world. External users can then call the service by sending some inputs, and get a response containing the output. 
 
+There are now many groups in Europe and the US developing climate services using the WPS standard.  An example of a climate service could be a process taking as inputs temperature and precipitation time series and returning a frost risk index for vineyards. The algorithm, developed in a collaboration between climate scientists and agronomers, would be wrapped in a WPS interface and offered through a web server. Users could then send URLs of files storing the input data and the process would run on the server and return the frost index. 
+
+This service delivery approach relieves the users of the installation of code, which for complex algorithms can be a challenge. It also relieves the users of maintaining hardware and storage for the underlying data. Because the algorithm's performance and validity is public, there is an incentive for the service provider to thoroughly test, validate and improve it.   
+
+
+Users that are neither programmers nor climatologists could then feed climate model simulations into the process and get an idea of which areas might become fit or unfit for wine production in the future. 
+
+This type of analysis is currently being done by climate service providers. It requires a close collaboration between climatologists and domain experts, is usually done for one specific project and applied to one specific region. Even if the code is open-source, By encapsulating this process into a WPS service,
+
+it becomes possible for the climatologist or domain expert to re-use
+
+agronomers to define the frost index correctly and feed it climate model simulation data. 
+
+The idea of WPS processes is to remove as many technical and computational obstacles as possible 
+
+ 
+
+
+
+
+be able to estimate the areas that will become  
+
+someone could feed climate model simulations into an algorithm computing whether climate conditions are adequate for vineyards. 
+
 The birdhouse project makes use of WPS to wrap climate service inside a WPS layer. 
 
 
