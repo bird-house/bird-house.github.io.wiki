@@ -49,7 +49,9 @@ The [Open Geospatial Consortium](www.opengeospatial.org) is a consortium of over
 
 There are now many groups in Europe and the US developing climate services using the WPS standard.  An example of a climate service could be a process taking as inputs temperature and precipitation time series and returning a frost risk index for vineyards. The algorithm, developed in a collaboration between climate scientists and agronomers, would be wrapped in a WPS interface and offered through a web server. Users could then send URLs of files storing the input data and the process would run on the server and return the frost index. 
 
-This service delivery approach relieves the users of the installation of code, which for complex algorithms can be a challenge. It also relieves the users of maintaining hardware and storage for the underlying data. Because the algorithm's performance and validity is public, there is an incentive for the service provider to thoroughly test, validate and improve it.   
+This service delivery approach relieves the users of the installation of code, which for complex algorithms can be a challenge. It also relieves the users of maintaining hardware and storage for the underlying data. Because the algorithm's performance and validity is public, there is an incentive for the service provider to thoroughly test, validate and improve it. In fact, the service model creates a pipeline for innovation, where researchers develop new and improved 
+
+Developers can specialize in improving services, knowing that 
 
 
 Users that are neither programmers nor climatologists could then feed climate model simulations into the process and get an idea of which areas might become fit or unfit for wine production in the future. 
