@@ -1,9 +1,12 @@
-## Use babybird Template
+## Use the Baby-Bird Template
 
 ... this is in the making. Sorry.
 
 ## Start with an existing Bird
 
+You can choose one of the existing Birds, fork it, and customize it to your own needs. 
+
+The easiest Bird to choose is the Emu, it has minimal dependencies and shows all options in defining a WPS process.
 
 1. create new repo on github/birdhouse black-swan
 2. clone black-swan repo:
