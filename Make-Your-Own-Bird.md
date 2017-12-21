@@ -6,35 +6,39 @@
 
 You can choose one of the existing Birds, fork it, and customize it to your own needs. 
 
-The easiest Bird to choose is the Emu, it has minimal dependencies and shows all options in defining a WPS process.
+The easiest Bird to choose is the [Emu](https://github.com/bird-house/emu), it has minimal dependencies and shows all options in defining a WPS process.
 
-1. create new repo on github/birdhouse black-swan
-2. clone black-swan repo:
+### Use GitHub to create a Bird based on existing one
 
-$ git clone git@github.com:bird-house/black-swan.git
+Follow step by step:
 
-3. add flyingpigeon as remote repo:
-
-$ cd black-swan
-$ git remote add flyingpigeon https://github.com/bird-house/flyingpigeon.git
-
-4. fetch next branch:
-
-$ git fetch flyingpigeon next
-
-5. reset your branch to flyingpigeon/next:
-
-$ git reset --hard flyingpigeon/next
-
-6. push to origin on github:
-
-$ git push -f origin master
-
-7. Remove remote flyingpigeon if not needed (optional)
-
-$ git remote -v
-$ git remote remove flyingpigeon
-
+1. Create a new repo on GitHub for your Bird, for example **mybird**.
+2. Clone your **mybird** repo:
+```
+    $ git clone git@github.com:myaccount/mybird.git
+```
+3. Add Emu as remote repo:
+```
+    $ cd mybird
+    $ git remote add emu https://github.com/bird-house/emu.git
+```
+4. Fetch `master` branch, **or any other branch** you want to build on:
+```
+    $ git fetch emu master
+```
+5. Reset your branch to `emu/master` (or to the other branch you have choosen):
+```
+   $ git reset --hard emu/master
+```
+6. Push to origin on GitHub:
+```
+   $ git push -f origin master
+```
+7. Remove remote Emu if not needed (optional)
+```
+   $ git remote -v
+   $ git remote remove flyingpigeon
+```
 8. Update the new bird to your needs ... for example change the bird name to "black-swan":
 
 $ grep -ri flyingpigeon environment.yml
