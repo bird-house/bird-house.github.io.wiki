@@ -8,11 +8,14 @@ You can choose one of the existing Birds, fork it, and customize it to your own 
 
 The easiest Bird to choose is the [Emu](https://github.com/bird-house/emu), it has minimal dependencies and shows all options in defining a WPS process.
 
-### Use GitHub to create a Bird based on existing one
+### Use GitHub to create a Bird based on Emu
 
 Follow step by step:
 
 1. Create a new repo on GitHub for your Bird, for example **mybird**.
+
+https://help.github.com/articles/create-a-repo/
+
 2. Clone your **mybird** repo:
 ```
     $ git clone git@github.com:myaccount/mybird.git
@@ -39,11 +42,19 @@ Follow step by step:
    $ git remote -v
    $ git remote remove flyingpigeon
 ```
-8. Update the new bird to your needs ... for example change the bird name to "black-swan":
 
-$ grep -ri flyingpigeon environment.yml
-$ grep -ri flyingpigeon profiles/
-$ grep -ri flyingpigeon setup.*
+You will have now a new bird which is a _partial fork_ of the original bird.
 
+### Change the Birds name
 
-9. Rename your python module flyingpigeon to black-swan ... adapt imports in python modules.
+You need to update the birds name in various configuration files. Some hints:
+```
+$ grep -ri emu environment.yml
+$ grep -ri emu profiles/
+$ grep -ri emu setup.*
+```
+### Customize your new Bird
+
+* Rename the Python module `emu` to `mybird` ... adapt imports in Python modules.
+* Remove the code and dependencies you don't need.
+* ...
