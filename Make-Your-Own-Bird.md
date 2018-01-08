@@ -18,7 +18,7 @@ https://help.github.com/articles/create-a-repo/
 
 2. Clone your **mybird** repo:
 ```
-    $ git clone git@github.com:myaccount/mybird.git
+    $ git clone https://github.com/myaccount/mybird.git
 ```
 3. Add Emu as remote repo:
 ```
