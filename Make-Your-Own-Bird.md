@@ -40,7 +40,7 @@ https://help.github.com/articles/create-a-repo/
 7. Remove remote Emu if not needed (optional)
 ```
    $ git remote -v
-   $ git remote remove flyingpigeon
+   $ git remote remove emu
 ```
 
 You will have now a new bird which is a _partial fork_ of the original bird.
