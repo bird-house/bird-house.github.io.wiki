@@ -7,17 +7,9 @@ Probably in the week 12-15 February 2018
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
 * Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
 * Mailing List and Chat: [Community](http://birdhouse.readthedocs.io/en/latest/community.html)
-
-
-## Location
-
-GotoMeeting: https://app.gotomeeting.com/?meetingId=730595141
-
-## Agenda (Draft)
-
+* Agenda (Draft):
 1. Welcome
 2. Review of action items
-
 
 <!--
 ## Next Meeting
