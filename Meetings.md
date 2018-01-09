@@ -9,6 +9,16 @@ Probably in the week 12-15 February 2018
 * Mailing List and Chat: [Community](http://birdhouse.readthedocs.io/en/latest/community.html)
 
 
+## Location
+
+GotoMeeting: https://app.gotomeeting.com/?meetingId=730595141
+
+## Agenda (Draft)
+
+1. Welcome
+2. Review of action items
+
+
 <!--
 ## Next Meeting
 
