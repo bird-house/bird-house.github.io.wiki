@@ -12,7 +12,7 @@ This Wiki provides an area for supporting information that frequently changes li
 ## Community
 
 * [Meetings](./Meetings)
-* [Code Sprints](./Code-Sprints)
+* [Workshops/Code Sprints](./Workshops)
 
 ## Development
 
