@@ -13,7 +13,7 @@ At [Ouranos](https://www.ouranos.ca/en/contact/) / [CRIM](http://www.crim.ca/en/
 * @Carsten
 * @Nils?
 
-# Planned Topics
+# Possible Topics
 
 Technical Topics:
 
