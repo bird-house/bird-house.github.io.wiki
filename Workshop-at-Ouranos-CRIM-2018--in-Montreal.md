@@ -1,6 +1,6 @@
 # Location
 
-At Ouranos / CRIM in Montreal, Canada
+At [Ouranos](https://www.ouranos.ca/en/contact/) / [CRIM](http://www.crim.ca/en/contact-us) in Montreal, Canada
 
 # Date
 
@@ -23,6 +23,7 @@ Technical Topics:
 * Extend WPS middleware (twitcher) for job monitoring etc ... (currently phoenix is _misused_ for this).
 * Merge codes from birds forks which can be commonly used ... not project-only specific.
 * A common WPS client for development purposes? 
+* Concepts for container orchestration.
 
 Non-Technical Topics:
 
