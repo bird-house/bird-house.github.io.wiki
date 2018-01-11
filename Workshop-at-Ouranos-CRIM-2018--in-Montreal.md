@@ -27,7 +27,7 @@ Technical Topics:
 
 Non-Technical Topics:
 
-* ...
+* Harnessing BIG DATA / CYBER STRUCTURES for sustainable development
 
 # Things discussed
 
