@@ -2,6 +2,14 @@
 
 At [Ouranos](https://www.ouranos.ca/en/contact/) / [CRIM](http://www.crim.ca/en/contact-us) in Montreal, Canada
 
+# Traveling
+
+Hotel recommendation near Ouranos: 
+* [Best Western Ville Marie](https://www.expedia.ca/fr/Montreal-Hotels-Best-Western-Ville-Marie-Montreal-Hotel-Suites.h563088.Description-Hotel), about $109.
+* 12-15 minute subway ride to CRIM. 
+* Plan about $10 per day for travel by subway.
+
+
 # Date
 
 2018-02-12 - 2018-02-15
