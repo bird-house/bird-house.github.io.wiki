@@ -28,6 +28,7 @@ Technical Topics:
 Non-Technical Topics:
 
 * Harnessing BIG DATA / CYBER STRUCTURES for sustainable development
+* presents at FOSS4G 
 
 # Things discussed
 
