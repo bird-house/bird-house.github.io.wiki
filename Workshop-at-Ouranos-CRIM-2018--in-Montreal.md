@@ -26,7 +26,9 @@ Hotel recommendation near Ouranos:
 Technical Topics:
 
 * Working on a common code base for Web Processing Services used in our various projects (PAVICS, Copernicus, ...).
-* Having a common bird like Flyingpigeon and/or tailor new birds.
+* Having a common bird like Flyingpigeon and/or tailor new birds (e.g. for EO-processes).
+* integration  of SNAP toolboxes http://forum.step.esa.int/
+* streamline flyingpigeon 
 * Working on a common WPS security middleware (twitcher).
 * Extend WPS middleware (twitcher) for job monitoring etc ... (currently phoenix is _misused_ for this).
 * Merge codes from birds forks which can be commonly used ... not project-only specific.
