@@ -9,6 +9,8 @@ Hotel recommendation near Ouranos:
 * 12-15 minute subway ride to CRIM. 
 * Plan about $10 per day for travel by subway.
 
+[Electronic Travel Authorization](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html) (eTA) to board flight to Canada.
+
 
 # Date
 
