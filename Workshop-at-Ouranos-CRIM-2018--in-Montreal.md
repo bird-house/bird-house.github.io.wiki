@@ -26,7 +26,7 @@ Hotel recommendation near Ouranos:
 Technical Topics:
 
 * Working on a common code base for Web Processing Services used in our various projects (PAVICS, Copernicus, ...).
-* Having a common bird like Flyingpigeon and/or tailor new birds (e.g. for EO-processes).
+* Having a common bird like Flyingpigeon and/or tailor new birds (e.g. "goose" for EO processes with satellite data).
 * integration  of SNAP toolboxes http://forum.step.esa.int/
 * streamline flyingpigeon 
 * Working on a common WPS security middleware (twitcher).
