@@ -38,6 +38,8 @@ Technical Topics:
 * Merge codes from birds forks which can be commonly used ... not project-only specific.
 * A common WPS client for development purposes? 
 * Concepts for container orchestration.
+* How to write good documentation?
+* release cycle / development workflow
 
 Non-Technical Topics:
 
