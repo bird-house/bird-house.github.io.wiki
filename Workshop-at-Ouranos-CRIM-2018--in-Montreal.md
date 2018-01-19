@@ -40,6 +40,7 @@ Technical Topics:
 * Concepts for container orchestration.
 * How to write good documentation?
 * release cycle / development workflow
+* Improving deployment: using Ansible ... Buildout becomes obsolete.
 
 Non-Technical Topics:
 
