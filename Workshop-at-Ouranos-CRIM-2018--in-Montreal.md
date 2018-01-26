@@ -23,7 +23,7 @@ Travel documents:
 * @Tom
 * @David
 * @Carsten
-* @Nils?
+* @Nils ;-)
 
 # Possible Topics
 
