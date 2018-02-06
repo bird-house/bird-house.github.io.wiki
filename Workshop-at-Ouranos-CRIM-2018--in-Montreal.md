@@ -34,7 +34,7 @@ Travel documents:
 
 # Agenda: 
 
-!https://github.com/bird-house/birdhouse-presentation/blob/master/images/PAV-17697351-060218-1055-92.pdf!
+https://github.com/bird-house/birdhouse-presentation/blob/master/images/PAV-17697351-060218-1055-92.pdf
 
 
 # Things discussed
