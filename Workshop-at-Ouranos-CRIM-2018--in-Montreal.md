@@ -41,11 +41,19 @@ Technical Topics:
 * How to write good documentation?
 * release cycle / development workflow
 * Improving deployment: using Ansible ... Buildout becomes obsolete.
+* Conda: How to survive dependency hell and support conda-forge.
+* How do we organize birds? By theme or requirements?
+* We have the need for a shared Python library with functionality used by more than one bird. Might be called "Feathers".
 
 Non-Technical Topics:
 
 * Harnessing BIG DATA / CYBER STRUCTURES for sustainable development
 * presents at FOSS4G 
+
+Coding Sprint Topics:
+
+* Working on shared Python library "Feathers".
+* Clean up the birds and tune them ... resulting in a bird that feels good for Ouranos/CRIM. We may have a split by technology (pure Python, R, ...). Also by production/project related birds and experimental exploration.
 
 # Things discussed
 
