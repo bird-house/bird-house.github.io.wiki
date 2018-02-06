@@ -1,0 +1,57 @@
+## Date/Time
+
+World Clock Meeting Planner:
+[Thursday 15 February 2018 1900h UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2018&month=2&day=15&hour=19&min=0&sec=0&p1=224&p2=75&p3=165&p4=136&p5=267&p6=307&p7=57)
+
+Votes: [Doodle](https://doodle.com/poll/k67zqmrqmwus5uyk)
+
+Please check your time zone.
+
+## Location
+
+GotoMeeting: https://app.gotomeeting.com/?meetingId=730595141
+
+## Agenda (Draft)
+
+1. Welcome
+2. Review of [action items](./Meeting-2017-12-19#action-items)
+
+## Attending
+
+* Carsten Ehbrecht
+* Nils Hempelmann
+* Nikolay Kadygrov
+* David Huard
+* Tom Landry
+
+<!---
+
+* Carsten Ehbrecht
+* Nils Hempelmann
+* Stephan Kindermann
+* Nikolay Kadygrov
+* Ben Koziol
+* Christian Pagé
+* Ag Stephens
+* Alessandro D’Anca
+* David Huard
+* Nikolay Kadygrov
+* Tobias Weigel
+* Tom Landry
+* Carmen Alvarez-Castro
+* Blaise Gauvin St-Denis
+-->
+
+## Minutes
+
+See [Google document](https://docs.google.com/document/d/1hrv8PziyoUF47SsemdJPz-H_ad_vGvAgeGHRRZcOsI8/edit).
+
+## Action Items
+
+## Next Meeting
+
+<!-- Next VC in 2018 -->
+
+To be announced.
+
+<!-- Next meeting should happen in about 2/3 months. -->
