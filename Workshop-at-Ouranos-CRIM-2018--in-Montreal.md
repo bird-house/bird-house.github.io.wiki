@@ -32,45 +32,10 @@ Travel documents:
 
 2018-02-12 - 2018-02-15
 
-# Attending
-
-* @Tom
-* @David
-* @Carsten
-* @Nils ;-)
-
 # Agenda: 
 
+!https://github.com/bird-house/birdhouse-presentation/blob/master/images/PAV-17697351-060218-1055-92.pdf!
 
-# Possible Topics
-
-Technical Topics:
-
-* Working on a common code base for Web Processing Services used in our various projects (PAVICS, Copernicus, ...).
-* Having a common bird like Flyingpigeon and/or tailor new birds (e.g. "goose" for EO processes with satellite data).
-* integration  of SNAP toolboxes http://forum.step.esa.int/
-* streamline flyingpigeon 
-* Working on a common WPS security middleware (twitcher).
-* Extend WPS middleware (twitcher) for job monitoring etc ... (currently phoenix is _misused_ for this).
-* Merge codes from birds forks which can be commonly used ... not project-only specific.
-* A common WPS client for development purposes? 
-* Concepts for container orchestration.
-* How to write good documentation?
-* release cycle / development workflow
-* Improving deployment: using Ansible ... Buildout becomes obsolete.
-* Conda: How to survive dependency hell and support conda-forge.
-* How do we organize birds? By theme or requirements?
-* We have the need for a shared Python library with functionality used by more than one bird. Might be called "Feathers".
-
-Non-Technical Topics:
-
-* Harnessing BIG DATA / CYBER STRUCTURES for sustainable development
-* presents at FOSS4G 
-
-Coding Sprint Topics:
-
-* Working on shared Python library "Feathers".
-* Clean up the birds and tune them ... resulting in a bird that feels good for Ouranos/CRIM. We may have a split by technology (pure Python, R, ...). Also by production/project related birds and experimental exploration.
 
 # Things discussed
 
