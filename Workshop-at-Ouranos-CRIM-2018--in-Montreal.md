@@ -1,6 +1,20 @@
+# Abstract:
+
+As the number of scientific studies and policy decisions requiring tailored climate information continues to increase, the demand for support from climate service centers to provide the latest information in the format most helpful for the end-user is also on the rise. Ouranos, being one such organization based in Montreal, has partnered with the Centre de recherche informatique de Montreal (CRIM) to develop a platform that will offer climate data products that have been identified as most useful for users through years of consultation. Funded by CANARIE, the PAVICS platform
+is built as modular free and open source (FOSS) components that target the various requirements of climate data analysis.
+
+PAVICS relies on Birdhouse, a collection of Python components to support data processing in the climate science community created by the German Climate Computing Centre (DKRZ) and Institut Pierre-Simon-Laplace (IPSL). Birdhouse exposes Open Geospatial Consortium (OGC) Web Processing Service (WPS) standard-based interfaces. One of these WPS, Flyingpigeon, contains a variety of processes and workflows used in climate impact or extreme weather event studies. Recents projects at CRIM and DKRZ advanced computing capabilities, application packaging, deployment processes and security, while enabling Earth Observation (EO) processes relevant to climate science and sustainable
+development in institutions like GIZ.
+
+This workshop aims to: share know-how and architectural approaches on middleware, services and research platforms; provide hands-on coding sessions to improve software components; state on practices to adopt for collaborative FOSS development; explore and align current and upcoming software development projects; strengthen Canada-Germany collaboration in Earth Sciences for scientifc communities and sustainable
+development.
+
 # Location
 
 At [Ouranos](https://www.ouranos.ca/en/contact/) / [CRIM](http://www.crim.ca/en/contact-us) in Montreal, Canada
+
+streamlined sessions can be joined remotly with: use Zoom meeting (instructios comming soon)
+
 
 # Traveling
 
@@ -24,6 +38,9 @@ Travel documents:
 * @David
 * @Carsten
 * @Nils ;-)
+
+# Agenda: 
+
 
 # Possible Topics
 
