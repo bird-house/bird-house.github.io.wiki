@@ -59,13 +59,30 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
   </td>
   <td align="left"> 
  </td>
-  <td align="left" style="background-color:green" > Big Data Cyber Structures for <br/>
+  <td align="left" > Big Data Cyber Structures for <br/>
                     sustainable development <br/>
                     Speaker: <br/>
                     Nils Hempelmann,<br/> 
                     GIZ (internal) <br/>
                     https://app.gotomeeting.com/?meetingId=730595141
 </td>
+</tr>
+
+
+<tr> 
+  <td align="center"> 9h30 </td>
+  <td align="left">
+  </td>
+  <td align="left">  Topic:<br/>
+    OGC NextGen<br/>
+Speaker: Ingo Simonis, OGC<br/> 
+    https://zoom.us/j/930895280 <br/>
+    Meeting ID: 930 895 280<br/>
+  </td>
+  <td align="left"> 
+ </td>
+  <td align="left" >
+  </td>
 </tr>
 
 </tbody></table>
