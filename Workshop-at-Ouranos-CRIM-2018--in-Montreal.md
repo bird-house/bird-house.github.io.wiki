@@ -38,7 +38,7 @@ https://github.com/bird-house/birdhouse-presentation/blob/master/images/PAV-1769
 
 <table><tbody>
 <tr> 
-  <td bgcolor="#00FF00" > Session <br/> stream lined </td>
+  <td style="background-color:green"  > Session <br/> stream lined </td>
 </tr>
 </tbody></table>
 
@@ -74,7 +74,7 @@ https://github.com/bird-house/birdhouse-presentation/blob/master/images/PAV-1769
                     <li> Celery and Docker for Cloud </li>
                     <li> Apache Spark </li></ul>
  </td>
-  <td align="left" bgcolor="#00FF00"> Big Data Cyber Structures for <br/>
+  <td align="left" style="background-color:green" > Big Data Cyber Structures for <br/>
                     sustainable development <br/>
                     Speaker: <br/>
                     Nils Hempelmann,<br/> 
