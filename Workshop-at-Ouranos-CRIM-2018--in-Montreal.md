@@ -77,8 +77,7 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
 <tr>
   <th>  11h00 </th>
   <th >  </th>
-  <th align="left" > Architecture:<br/> Common
-       components <br/>
+  <th align="left" >  Common components <br/>
     <a href="https://zoom.us/j/930895280">JOIN MEETING</a> <br/>
     Meeting ID: 930 895 280<br/>
  </th>
@@ -88,7 +87,9 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
 </tr>
  <tr>
   <th>  13h00  </th>
-  <th align="center"> Middleware  <br/></th>
+  <th align="center"> Middleware  <br/> 
+ <a href="https://zoom.us/j/373537196">JOIN MEETING</a> <br/> 
+Meeting ID: 373 537 196 </th>
   <th align="center">   Climate Services  <br/>
  <a href="https://zoom.us/j/930895280">JOIN MEETING</a> <br/>
     Meeting ID: 930 895 280<br/> </th>
