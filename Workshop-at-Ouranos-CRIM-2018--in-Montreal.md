@@ -110,13 +110,15 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
 * Ben Koziol, Software Engineer, NOAA Environmental Software Infrastructure and Interoperability group (confirmed)
 
 ## Coding Sprint Topics
+
   * Working on shared Python library "Feathers".
   * Clean up the birds and tune them ... 
-  * streamline flyingpigeon
-  * resulting in a bird that feels good for Ouranos/CRIM. We may have a split by technology (pure Python, R, ...).. 
-  * Also by production/project related birds and experimental exploration.
-  * new birds (e.g. "goose" for EO processes with satellite data)
-  * integration  of SNAP toolboxes http://forum.step.esa.int/ 
+    * streamline flyingpigeon
+    * resulting in a bird that feels good for Ouranos/CRIM. 
+    * We may split Birds by technology (pure Python, R, ...)
+    * We may also split Birds by production/project related birds and experimental exploration.
+  * New birds (e.g. "goose" for EO processes with satellite data)
+  * Integration  of SNAP toolboxes http://forum.step.esa.int/ 
   * Working on a common WPS security middleware (twitcher). 
   * Extend WPS middleware (twitcher) for job monitoring etc ... (currently phoenix is _misused_ for this).
   * Merge codes from birds forks which can be commonly used ... not project-only specific.
