@@ -1,4 +1,4 @@
-## Abstract:
+## About:
 
 As the number of scientific studies and policy decisions requiring tailored climate information continues to increase, the demand for support from climate service centers to provide the latest information in the format most helpful for the end-user is also on the rise. Ouranos, being one such organization based in Montreal, has partnered with the Centre de recherche informatique de Montreal (CRIM) to develop a platform that will offer climate data products that have been identified as most useful for users through years of consultation. Funded by CANARIE, the PAVICS platform
 is built as modular free and open source (FOSS) components that target the various requirements of climate data analysis.
@@ -93,8 +93,7 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
    </th>
   <th align="center">  Thematic platforms  <br/>
   <a href="https://zoom.us/j/414220815">JOIN SESSION</a> <br/> </th>
-  <th align="center" > </th> 
-<td >  </td>
+  <th  > </th> 
 </tr>
   <th> 14h00  </th>
   <th>  </th>
@@ -102,7 +101,6 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
   <th>  </th>
   <th align="center">Birdhouse VC  <br/>
   <a href="https://app.gotomeeting.com/?meetingId=730595141">JOIN SESSION</a> </th> 
-
 </table>​
 
 ## Participants
