@@ -36,16 +36,48 @@ Travel documents:
 
 https://github.com/bird-house/birdhouse-presentation/blob/master/images/PAV-17697351-060218-1055-92.pdf
 
-|                 | Monday 12th             | Tuesday 13th    | Wednesday 14th  | Thursday 15th   | 
-| --------------- | ----------------------- | --------------- | --------------- | --------------- |
-|  9h00           | Welcome to participants |                                                     |
-|                 | Workshop agenda review  |                                                     |
-|                 | Canada-led activities   |                                                     |
-|                 | * CRIM, Ouranos         |                                                     |
-|                 | * Other collaborators   |                                                     |
-|-------------------------------------------------------------------------------------------------|
-|                                                                                                 |
-|-------------------------------------------------------------------------------------------------|
+<table><tbody>
+<tr>
+  <th>   </th>
+  <th align="center"> Monday 12th </th>
+  <th align="center"> Tuesday 13th </th>
+  <th align="center"> Wednesday 14th </th>
+  <th align="center"> Thursday 15th </th> 
+</tr>
+
+<tr> 
+  <td align="center"> 9h00 </td>
+  <td align="left">Welcome to participants <br/>
+                    Workshop agenda review <br/>
+                    Canada-led activities<br/>
+                   <ul><li>CRIM, Ouranos</li> <li> Other collaborators </li></ul>
+  </td>
+  <td align="left">  Technical and architectural  <br/>
+                     discussion: upcoming or <br/>
+                     current projects <br/>
+                     <ul><li> Copernicus (CLIPC)</li> 
+                     <li>Horizon 2020</li>
+                     <li>(IS-ENES)</li>
+                     <li>NRCan Forestry</li>
+                     <li>Innovation Program (FIP)</li>
+                     </ul>
+  </td>
+  <td align="left"> Orchestration and <br/>
+                    sceduling part I
+                    ul><li> DRMAA in PyWPS for HPC </li>
+                    <li> Celery and Docker for Cloud </li>
+                    <li> Apache Spark </li></ul>
+ </td>
+  <td align="left"> Big Data Cyber Structures for <br/>
+                    sustainable development <br/>
+                    Speaker: <br/>
+                    Nils Hempelmann,<br/> 
+                    GIZ (internal)
+</td>
+</tr>
+
+</tbody></table>
+
 
 
 ## Participants:
