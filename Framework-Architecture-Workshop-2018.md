@@ -64,7 +64,7 @@ Travel documents:
  </td>
  <td > Cyber Structures for <br/>
        sustainable development <br/>
-<a href="https://app.gotomeeting.com/?meetingId=730595141">JOIN SESSION</a>
+ <a href="https://zoom.us/j/303820192">JOIN SESSION</a>
  </td>
  </tr>
 
@@ -83,7 +83,7 @@ Travel documents:
   <th>  11h00 </th>
   <th >  </th>
   <th align="left" >  Common components <br/>
-    <a href="https://zoom.us/j/930895280">JOIN SESSION</a> <br/>
+<a href="https://app.gotomeeting.com/?meetingId=730595141">JOIN SESSION</a>
  </th>
  <th align="left"> EO activities  <br/> 
       <a href="https://zoom.us/j/414220815">JOIN SESSION</a> <br/>  
@@ -95,10 +95,10 @@ Travel documents:
      <a href="https://zoom.us/j/373537196">JOIN SESSION</a> <br/> 
     </th>
   <th align="center" >   Climate Services  <br/>
-  <a href="https://zoom.us/j/930895280">JOIN SESSION</a> <br/>
+  <a href="https://app.gotomeeting.com/?meetingId=730595141">JOIN SESSION</a>
    </th>
-  <th align="center">  Thematic platforms  <br/>
-  <a href="https://zoom.us/j/414220815">JOIN SESSION</a> <br/> </th>
+  <th align="center">  Thematic platforms <br/>
+  <a href="https://zoom.us/j/303820192">JOIN SESSION</a> <br/> </th>
   <th  > </th> 
 </tr>
   <th> 14h00  </th>
@@ -106,7 +106,7 @@ Travel documents:
   <th>  </th>
   <th>  </th>
   <th align="center">Birdhouse VC  <br/>
-  <a href="https://app.gotomeeting.com/?meetingId=730595141">JOIN SESSION</a> </th> 
+  <a href="https://zoom.us/j/451803619">JOIN SESSION</a> </th> 
 </table>​
 
 ## Participants
