@@ -85,17 +85,21 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
 </tr>
  <tr>
   <th>  13h00  </th>
-  <th align="center" td rowspan="2" > Middleware  <br/> 
+  <th align="center" > Middleware  <br/> 
      <a href="https://zoom.us/j/373537196">JOIN SESSION</a> <br/> 
     </th>
-  <th align="center" td rowspan="2">   Climate Services  <br/>
+  <th align="center" >   Climate Services  <br/>
   <a href="https://zoom.us/j/930895280">JOIN SESSION</a> <br/>
    </th>
-  <th align="center" td rowspan="2">  Thematic platforms  <br/>
+  <th align="center">  Thematic platforms  <br/>
   <a href="https://zoom.us/j/414220815">JOIN SESSION</a> <br/> </th>
   <th align="center" > </th> 
+<td >  </td>
 </tr>
   <th> 14h00  </th>
+  <th>  </th>
+  <th>  </th>
+  <th>  </th>
   <th align="center">Birdhouse VC  <br/>
   <a href="https://app.gotomeeting.com/?meetingId=730595141">JOIN SESSION</a> </th> 
 
