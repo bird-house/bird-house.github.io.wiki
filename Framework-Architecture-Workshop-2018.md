@@ -40,6 +40,8 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
 
 [Agenda as PDF (Draft, version 2018-02-06)](https://github.com/bird-house/bird-house.github.io/raw/master/attachments/workshop-2018-02-crim-ouranos-montreal/PAV-17697351-060218-1055-92.pdf)
 
+[DAY1](https://github.com/bird-house/bird-house.github.io/wiki/DAY1---Framework-Architecture-Workshop-2018)
+
 ## information for streamlined sessions:
 
 <table>
