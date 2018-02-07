@@ -89,26 +89,27 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
 </tbody></table>
 
 
-## Participants:
+## Participants
 
-Carsten Eberecht, software architect, German Climate Computing Centre (DKRZ)
-Dr. Nils Hempelmann, technical advisor, German Cooperation (GIZ)
-Tom Landry, project manager, CRIM
-David Byrns, technical lead, CRIM
-Samuel Foucher, principal investigator, CRIM
-Équipe PAVICS du CRIM
-Blaise Gauvin St-Denis, Ouranos
-Travis Logan, Ouranos
-Trevor Smith, Ouranos
-David Huard, Ouranos
-Mourad Labassi, Ouranos
+* Carsten Eberecht, software architect, German Climate Computing Centre (DKRZ)
+* Dr. Nils Hempelmann, technical advisor, German Cooperation (GIZ)
+* Tom Landry, project manager, CRIM
+* David Byrns, technical lead, CRIM
+* Samuel Foucher, principal investigator, CRIM
+* Équipe PAVICS du CRIM
+* Blaise Gauvin St-Denis, Ouranos
+* Travis Logan, Ouranos
+* Trevor Smith, Ouranos
+* David Huard, Ouranos
+* Mourad Labassi, Ouranos
 
-## Invited speakers:
-Dr. Ingo Simonis, Director, Interoperability Programs and Science, OGC (confirmed) 
-Charles Doutriaux, Data Scientist, Lawrence Livermore National Laboratory (confirmed)
-Ben Koziol, Software Engineer, NOAA Environmental Software Infrastructure and Interoperability group (confirmed)
+## Invited speakers
 
-## Coding Sprint Topics:
+* Dr. Ingo Simonis, Director, Interoperability Programs and Science, OGC (confirmed) 
+* Charles Doutriaux, Data Scientist, Lawrence Livermore National Laboratory (confirmed)
+* Ben Koziol, Software Engineer, NOAA Environmental Software Infrastructure and Interoperability group (confirmed)
+
+## Coding Sprint Topics
   * Working on shared Python library "Feathers".
   * Clean up the birds and tune them ... 
   * streamline flyingpigeon
