@@ -12,6 +12,7 @@ development.
 ## Location
 
 At [Ouranos](https://www.ouranos.ca/en/contact/) / [CRIM](http://www.crim.ca/en/contact-us) in Montreal, Canada
+
 Some sessions are streamlined for remote participation. 
 
 ## Traveling
