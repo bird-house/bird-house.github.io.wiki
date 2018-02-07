@@ -58,7 +58,7 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
  </td>
  <td > Cyber Structures for <br/>
        sustainable development <br/>
-<a href="https://app.gotomeeting.com/?meetingId=730595141">JOIN MEETING</a>
+<a href="https://app.gotomeeting.com/?meetingId=730595141">JOIN SESSION</a>
  </td>
  </tr>
 
@@ -67,7 +67,7 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
   <td > </td>
   <td align="left">
     OGC Next Generation <br/>
-    <a href="https://zoom.us/j/930895280">JOIN MEETING</a> <br/>
+    <a href="https://zoom.us/j/930895280">JOIN SESSION</a> <br/>
   </td>
   <td >  </td>
   <td >  </td>
@@ -77,28 +77,27 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
   <th>  11h00 </th>
   <th >  </th>
   <th align="left" >  Common components <br/>
-    <a href="https://zoom.us/j/930895280">JOIN MEETING</a> <br/>
+    <a href="https://zoom.us/j/930895280">JOIN SESSION</a> <br/>
  </th>
  <th align="left"> EO activities  <br/> 
-      <a href="https://zoom.us/j/414220815">JOIN MEETING</a> <br/>  
+      <a href="https://zoom.us/j/414220815">JOIN SESSION</a> <br/>  
   <th>  </th> 
 </tr>
  <tr>
   <th>  13h00  </th>
   <th align="center" td rowspan="2" > Middleware  <br/> 
-     <a href="https://zoom.us/j/373537196">JOIN MEETING</a> <br/> 
+     <a href="https://zoom.us/j/373537196">JOIN SESSION</a> <br/> 
     </th>
   <th align="center" td rowspan="2">   Climate Services  <br/>
-  <a href="https://zoom.us/j/930895280">JOIN MEETING</a> <br/>
+  <a href="https://zoom.us/j/930895280">JOIN SESSION</a> <br/>
    </th>
   <th align="center" td rowspan="2">  Thematic platforms  <br/>
-  <a href="https://zoom.us/j/414220815">JOIN MEETING</a> <br/> </th>
+  <a href="https://zoom.us/j/414220815">JOIN SESSION</a> <br/> </th>
   <th align="center" > </th> 
 </tr>
   <th> 14h00  </th>
- 
   <th align="center">Birdhouse VC  <br/>
-  <a href="https://app.gotomeeting.com/?meetingId=730595141">JOIN MEETING</a> </th> 
+  <a href="https://app.gotomeeting.com/?meetingId=730595141">JOIN SESSION</a> </th> 
 
 </table>​
 
