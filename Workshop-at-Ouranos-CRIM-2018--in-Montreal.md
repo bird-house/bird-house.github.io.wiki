@@ -1,4 +1,4 @@
-# Abstract:
+## Abstract:
 
 As the number of scientific studies and policy decisions requiring tailored climate information continues to increase, the demand for support from climate service centers to provide the latest information in the format most helpful for the end-user is also on the rise. Ouranos, being one such organization based in Montreal, has partnered with the Centre de recherche informatique de Montreal (CRIM) to develop a platform that will offer climate data products that have been identified as most useful for users through years of consultation. Funded by CANARIE, the PAVICS platform
 is built as modular free and open source (FOSS) components that target the various requirements of climate data analysis.
@@ -9,14 +9,14 @@ development in institutions like GIZ.
 This workshop aims to: share know-how and architectural approaches on middleware, services and research platforms; provide hands-on coding sessions to improve software components; state on practices to adopt for collaborative FOSS development; explore and align current and upcoming software development projects; strengthen Canada-Germany collaboration in Earth Sciences for scientifc communities and sustainable
 development.
 
-# Location
+## Location
 
 At [Ouranos](https://www.ouranos.ca/en/contact/) / [CRIM](http://www.crim.ca/en/contact-us) in Montreal, Canada
 
 streamlined sessions can be joined remotly with: use Zoom meeting (instructios comming soon)
 
 
-# Traveling
+## Traveling
 
 Hotel recommendation near Ouranos: 
 * [Best Western Ville Marie](https://www.expedia.ca/fr/Montreal-Hotels-Best-Western-Ville-Marie-Montreal-Hotel-Suites.h563088.Description-Hotel), about $109.
@@ -28,7 +28,7 @@ Travel documents:
 * [Hint: 0 or O in Passport (German)](https://www.estas.de/reisepassnummer-o-oder-0)
 
 
-# Date
+## Date
 
 2018-02-12 - 2018-02-15
 
@@ -36,6 +36,36 @@ Travel documents:
 
 https://github.com/bird-house/birdhouse-presentation/blob/master/images/PAV-17697351-060218-1055-92.pdf
 
+|                 | Monday 12th             | Tuesday 13th    | Wednesday 14th  | Thursday 15th   | 
+| --------------- | ----------------------- | --------------- | --------------- | --------------- |
+|  9h00           | Welcome to participants |                                                     |
+|                 | Workshop agenda review  |                                                     |
+|                 | Canada-led activities   |                                                     |
+|                 | * CRIM, Ouranos         |                                                     |
+|                 | * Other collaborators   |                                                     |
+|-------------------------------------------------------------------------------------------------|
+|                                                                                                 |
+|-------------------------------------------------------------------------------------------------|
+
+
+## Participants:
+
+Carsten Eberecht, software architect, German Climate Computing Centre (DKRZ)
+Dr. Nils Hempelmann, technical advisor, German Cooperation (GIZ)
+Tom Landry, project manager, CRIM
+David Byrns, technical lead, CRIM
+Samuel Foucher, principal investigator, CRIM
+Équipe PAVICS du CRIM
+Blaise Gauvin St-Denis, Ouranos
+Travis Logan, Ouranos
+Trevor Smith, Ouranos
+David Huard, Ouranos
+Mourad Labassi, Ouranos
+
+## Invited speakers:
+Dr. Ingo Simonis, Director, Interoperability Programs and Science, OGC (confirmed)
+Charles Doutriaux, Data Scientist, Lawrence Livermore National Laboratory (confirmed)
+Ben Koziol, Software Engineer, NOAA Environmental Software Infrastructure and Interoperability group (confirmed)
 
 # Things discussed
 
