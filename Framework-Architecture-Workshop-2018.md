@@ -34,12 +34,12 @@ Travel documents:
 
 # Agenda: 
 
-[Agenda as PDF (Version 2018-02-07)](https://github.com/bird-house/bird-house.github.io/blob/master/attachments/workshop-2018-02-crim-ouranos-montreal/PAV-17697351-070218-1011-108.pdf)
+* [Agenda as PDF (Version 2018-02-07)](https://github.com/bird-house/bird-house.github.io/blob/master/attachments/workshop-2018-02-crim-ouranos-montreal/PAV-17697351-070218-1011-108.pdf)
 
-[DAY 1](https://github.com/bird-house/bird-house.github.io/blob/master/attachments/workshop-2018-02-crim-ouranos-montreal/PAV-Day1-070218-1012-110.pdf)
-[DAY 2](https://github.com/bird-house/bird-house.github.io/blob/master/attachments/workshop-2018-02-crim-ouranos-montreal/PAV-Day2-070218-1012-112.pdf)
-[DAY 3](https://github.com/bird-house/bird-house.github.io/blob/master/attachments/workshop-2018-02-crim-ouranos-montreal/PAV-Day3-070218-1012-114.pdf)
-[DAY 4](https://github.com/bird-house/bird-house.github.io/blob/master/attachments/workshop-2018-02-crim-ouranos-montreal/PAV-Day4-070218-1017-118.pdf)
+* [DAY 1](https://github.com/bird-house/bird-house.github.io/blob/master/attachments/workshop-2018-02-crim-ouranos-montreal/PAV-Day1-070218-1012-110.pdf)
+* [DAY 2](https://github.com/bird-house/bird-house.github.io/blob/master/attachments/workshop-2018-02-crim-ouranos-montreal/PAV-Day2-070218-1012-112.pdf)
+* [DAY 3](https://github.com/bird-house/bird-house.github.io/blob/master/attachments/workshop-2018-02-crim-ouranos-montreal/PAV-Day3-070218-1012-114.pdf)
+* [DAY 4](https://github.com/bird-house/bird-house.github.io/blob/master/attachments/workshop-2018-02-crim-ouranos-montreal/PAV-Day4-070218-1017-118.pdf)
 
 
 [all files](https://github.com/bird-house/bird-house.github.io/tree/master/attachments/workshop-2018-02-crim-ouranos-montreal)
