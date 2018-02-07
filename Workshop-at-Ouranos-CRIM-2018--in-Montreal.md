@@ -56,7 +56,7 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
   </td>
   <td align="left"> 
  </td>
- <td > Big Data Cyber Structures for <br/>
+ <td > Cyber Structures for <br/>
        sustainable development <br/>
 <a href="https://app.gotomeeting.com/?meetingId=730595141">JOIN MEETING</a>
  </td>
@@ -79,7 +79,8 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
   <th >  </th>
   <th align="left" > Architecture:<br/> Common
        components <br/>
-<a href="https://zoom.us/j/930895280">JOIN MEETING</a> <br/>
+    <a href="https://zoom.us/j/930895280">JOIN MEETING</a> <br/>
+    Meeting ID: 930 895 280<br/>
  </th>
  <th align="left"> EO activities  <br/> 
       <a href="https://zoom.us/j/414220815">JOIN MEETING</a> <br/>  
@@ -87,9 +88,12 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
 </tr>
  <tr>
   <th>  13h00  </th>
-  <th align="center">  </th>
-  <th align="center">  </th>
-  <th align="center">  </th>
+  <th align="center"> Middleware  <br/></th>
+  <th align="center">   Climate Services  <br/>
+ <a href="https://zoom.us/j/930895280">JOIN MEETING</a> <br/>
+    Meeting ID: 930 895 280<br/> </th>
+  <th align="center">  Thematic platforms  <br/>
+  <a href="https://zoom.us/j/414220815">JOIN MEETING</a> <br/> </th>
   <th align="center"> Birdhouse VC  <br/>
   <a href="https://app.gotomeeting.com/?meetingId=730595141">JOIN MEETING</a></th> 
 </tr>
