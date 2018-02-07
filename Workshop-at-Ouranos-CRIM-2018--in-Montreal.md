@@ -40,11 +40,7 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
 
 [Agenda as PDF (Draft, version 2018-02-06)](https://github.com/bird-house/bird-house.github.io/raw/master/attachments/workshop-2018-02-crim-ouranos-montreal/PAV-17697351-060218-1055-92.pdf)
 
-<table><tbody>
-<tr> 
-  <td style="background-color:green"  > Session <br/> stream lined </td>
-</tr>
-</tbody></table>
+## information for streamlined sessions:
 
 <table><tbody>
 <tr>
@@ -57,32 +53,18 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
 
 <tr> 
   <td align="center"> 9h00 </td>
-  <td align="left">Welcome to participants <br/>
-                    Workshop agenda review <br/>
-                    Canada-led activities<br/>
-                   <ul><li>CRIM, Ouranos</li> <li> Other collaborators </li></ul>
+  <td align="left">
   </td>
-  <td align="left">  Technical and architectural  <br/>
-                     discussion: upcoming or <br/>
-                     current projects <br/>
-                     <ul><li> Copernicus (CLIPC)</li> 
-                     <li>Horizon 2020</li>
-                     <li>(IS-ENES)</li>
-                     <li>NRCan Forestry</li>
-                     <li>Innovation Program (FIP)</li>
-                     </ul>
+  <td align="left"> 
   </td>
-  <td align="left"> Orchestration and <br/>
-                    sceduling part I
-                    ul><li> DRMAA in PyWPS for HPC </li>
-                    <li> Celery and Docker for Cloud </li>
-                    <li> Apache Spark </li></ul>
+  <td align="left"> 
  </td>
   <td align="left" style="background-color:green" > Big Data Cyber Structures for <br/>
                     sustainable development <br/>
                     Speaker: <br/>
                     Nils Hempelmann,<br/> 
-                    GIZ (internal)
+                    GIZ (internal) <br/>
+                    https://app.gotomeeting.com/?meetingId=730595141
 </td>
 </tr>
 
