@@ -68,7 +68,6 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
   <td align="left">
     OGC Next Generation <br/>
     <a href="https://zoom.us/j/930895280">JOIN MEETING</a> <br/>
-    Meeting ID: 930 895 280<br/>
   </td>
   <td >  </td>
   <td >  </td>
@@ -79,7 +78,6 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
   <th >  </th>
   <th align="left" >  Common components <br/>
     <a href="https://zoom.us/j/930895280">JOIN MEETING</a> <br/>
-    Meeting ID: 930 895 280<br/>
  </th>
  <th align="left"> EO activities  <br/> 
       <a href="https://zoom.us/j/414220815">JOIN MEETING</a> <br/>  
@@ -87,17 +85,21 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
 </tr>
  <tr>
   <th>  13h00  </th>
-  <th align="center"> Middleware  <br/> 
- <a href="https://zoom.us/j/373537196">JOIN MEETING</a> <br/> 
-Meeting ID: 373 537 196 </th>
-  <th align="center">   Climate Services  <br/>
- <a href="https://zoom.us/j/930895280">JOIN MEETING</a> <br/>
-    Meeting ID: 930 895 280<br/> </th>
-  <th align="center">  Thematic platforms  <br/>
+  <th align="center" td rowspan="2" > Middleware  <br/> 
+     <a href="https://zoom.us/j/373537196">JOIN MEETING</a> <br/> 
+    </th>
+  <th align="center" td rowspan="2">   Climate Services  <br/>
+  <a href="https://zoom.us/j/930895280">JOIN MEETING</a> <br/>
+   </th>
+  <th align="center" td rowspan="2">  Thematic platforms  <br/>
   <a href="https://zoom.us/j/414220815">JOIN MEETING</a> <br/> </th>
-  <th align="center"> Birdhouse VC  <br/>
-  <a href="https://app.gotomeeting.com/?meetingId=730595141">JOIN MEETING</a></th> 
+  <th align="center" > </th> 
 </tr>
+  <th> 14h00  </th>
+ 
+  <th align="center">Birdhouse VC  <br/>
+  <a href="https://app.gotomeeting.com/?meetingId=730595141">JOIN MEETING</a> </th> 
+
 </table>​
 
 ## Participants
