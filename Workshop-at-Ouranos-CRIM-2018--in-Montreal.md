@@ -58,7 +58,7 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
  </td>
  <td > Big Data Cyber Structures for <br/>
        sustainable development <br/>
-       https://app.gotomeeting.com/?meetingId=730595141
+<a href="https://app.gotomeeting.com/?meetingId=730595141">JOIN MEETING</a>
  </td>
  </tr>
 
@@ -67,7 +67,7 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
   <td > </td>
   <td align="left">
     OGC Next Generation <br/>
-    https://zoom.us/j/930895280 <br/>
+    <a href="https://zoom.us/j/930895280">JOIN MEETING</a> <br/>
     Meeting ID: 930 895 280<br/>
   </td>
   <td >  </td>
@@ -79,12 +79,10 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
   <th >  </th>
   <th align="left" > Architecture:<br/> Common
        components <br/>
-         https://zoom.us/j/930895280
+<a href="https://zoom.us/j/930895280">JOIN MEETING</a> <br/>
  </th>
  <th align="left"> EO activities  <br/> 
-      Speaker:<br/>
-      Samuel Foucher  <br/>  
-      https://zoom.us/j/414220815 </th>
+      <a href="https://zoom.us/j/414220815">JOIN MEETING</a> <br/>  
   <th>  </th> 
 </tr>
  <tr>
@@ -93,7 +91,7 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
   <th align="center">  </th>
   <th align="center">  </th>
   <th align="center"> Birdhouse VC  <br/>
-       https://app.gotomeeting.com/?meetingId=730595141 </th> 
+  <a href="https://app.gotomeeting.com/?meetingId=730595141">JOIN MEETING</a></th> 
 </tr>
 </table>​
 
