@@ -12,9 +12,7 @@ development.
 ## Location
 
 At [Ouranos](https://www.ouranos.ca/en/contact/) / [CRIM](http://www.crim.ca/en/contact-us) in Montreal, Canada
-
-streamlined sessions can be joined remotly with: use Zoom meeting (instructios comming soon)
-
+Some sessions are streamlined for remote participation. 
 
 ## Traveling
 
@@ -43,6 +41,7 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
 ## information for streamlined sessions:
 
 <table>
+<tr>
   <th>   </th>
   <th align="center"> Monday 12th </th>
   <th align="center"> Tuesday 13th </th>
@@ -57,25 +56,36 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
   </td>
   <td align="left"> 
  </td>
- <td  rowspan="2" > Big Data Cyber Structures for <br/>
-                    sustainable development <br/>
-                    Speaker: <br/>
-                    Nils Hempelmann,<br/> 
-                    GIZ (internal) <br/>
-                    https://app.gotomeeting.com/?meetingId=730595141
+ <td > Big Data Cyber Structures for <br/>
+       sustainable development <br/>
+       https://app.gotomeeting.com/?meetingId=730595141
  </td>
  </tr>
+
  <tr> 
-  <td align="center"> 9h30 </td>
-  <td align="left">
-  </td>
-  <td align="left">  Topic:<br/>
-    OGC NextGen<br/>
-    Speaker: Ingo Simonis, OGC<br/> 
+  <td align="center"> 10h00 </td>
+  <td > </td>
+  <td >
+    OGC Next Generation <br/>
     https://zoom.us/j/930895280 <br/>
     Meeting ID: 930 895 280<br/>
   </td>
   <td >  </td>
+  <td >  </td>
+</tr>
+
+<tr>
+  <th>  11h00 </th>
+  <th >  </th>
+  <th > Architecture:<br/> Common
+       components <br/>
+         https://zoom.us/j/930895280
+ </th>
+ <th> EO activities  <br/> 
+      Speaker:<br/>
+      Samuel Foucher  <br/>  
+      https://zoom.us/j/414220815 </th>
+  <th>  </th> 
 </tr>
  
 </table>​
