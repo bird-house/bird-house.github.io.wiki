@@ -37,6 +37,12 @@ Travel documents:
 https://github.com/bird-house/birdhouse-presentation/blob/master/images/PAV-17697351-060218-1055-92.pdf
 
 <table><tbody>
+<tr> 
+  <td bgcolor="#FF0000" > Session <br/> stream lined </td>
+</tr>
+</tbody></table>
+
+<table><tbody>
 <tr>
   <th>   </th>
   <th align="center"> Monday 12th </th>
@@ -68,7 +74,7 @@ https://github.com/bird-house/birdhouse-presentation/blob/master/images/PAV-1769
                     <li> Celery and Docker for Cloud </li>
                     <li> Apache Spark </li></ul>
  </td>
-  <td align="left"> Big Data Cyber Structures for <br/>
+  <td align="left" bgcolor="#FF0000"> Big Data Cyber Structures for <br/>
                     sustainable development <br/>
                     Speaker: <br/>
                     Nils Hempelmann,<br/> 
@@ -77,7 +83,6 @@ https://github.com/bird-house/birdhouse-presentation/blob/master/images/PAV-1769
 </tr>
 
 </tbody></table>
-
 
 
 ## Participants:
