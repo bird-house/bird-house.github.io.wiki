@@ -29,6 +29,7 @@ Travel documents:
 ## Date
 
 2018-02-12 - 2018-02-15
+** all times in EST – Eastern Standard Time **
 
 ## Attachments
 
