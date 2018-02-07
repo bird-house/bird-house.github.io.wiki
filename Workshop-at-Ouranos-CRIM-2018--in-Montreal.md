@@ -65,7 +65,7 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
  <tr> 
   <td align="center"> 10h00 </td>
   <td > </td>
-  <td >
+  <td align="left">
     OGC Next Generation <br/>
     https://zoom.us/j/930895280 <br/>
     Meeting ID: 930 895 280<br/>
@@ -77,17 +77,24 @@ https://github.com/bird-house/bird-house.github.io/tree/master/attachments/works
 <tr>
   <th>  11h00 </th>
   <th >  </th>
-  <th > Architecture:<br/> Common
+  <th align="left" > Architecture:<br/> Common
        components <br/>
          https://zoom.us/j/930895280
  </th>
- <th> EO activities  <br/> 
+ <th align="left"> EO activities  <br/> 
       Speaker:<br/>
       Samuel Foucher  <br/>  
       https://zoom.us/j/414220815 </th>
   <th>  </th> 
 </tr>
- 
+ <tr>
+  <th>  13h00  </th>
+  <th align="center">  </th>
+  <th align="center">  </th>
+  <th align="center">  </th>
+  <th align="center"> Birdhouse VC  <br/>
+       https://app.gotomeeting.com/?meetingId=730595141 </th> 
+</tr>
 </table>​
 
 ## Participants
