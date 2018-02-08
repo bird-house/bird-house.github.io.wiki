@@ -15,12 +15,14 @@ In the week 12-15 February 2018
 
 Next VC at [Thursday 15 February 2018 19:00h UTC](./Meeting-2018-02-15)
 
-The VC will be at the end of a four day workshop where we can present a workshop summary and first outcomes.
+The VC will be at the end of a four days workshop about "Framework Architecture".
+At the VC we present a workshop summary and first outcomes.
+
+There is the opportunity to join the workshop events remotly. [Here are further information.](https://github.com/bird-house/bird-house.github.io/wiki/Framework-Architecture-Workshop-2018)
 
 [Topics to be discussed](https://docs.google.com/document/d/1OtrY9xaFAYzyh9u_WOw8keMHSMqQ3r237yUqGL07zLg/edit?usp=sharing)
 
-There might also be an opportunity to stream some of the workshop events. 
-We'll come up with further infos on that.
+
 
 ## Previous meetings
 
