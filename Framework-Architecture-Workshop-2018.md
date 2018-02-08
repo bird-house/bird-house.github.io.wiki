@@ -112,7 +112,7 @@ Travel documents:
 ## Participants
 
 * Carsten Eberecht, software architect, German Climate Computing Centre (DKRZ)
-* Dr. Nils Hempelmann, technical advisor, German Cooperation (GIZ)
+* Nils Hempelmann, technical advisor, German Cooperation (GIZ)
 * Tom Landry, project manager, CRIM
 * David Byrns, technical lead, CRIM
 * Samuel Foucher, principal investigator, CRIM
