@@ -144,6 +144,14 @@ Travel documents:
   * Extend WPS middleware (twitcher) for job monitoring etc ... (currently phoenix is _misused_ for this).
   * Merge codes from birds forks which can be commonly used ... not project-only specific.
 
+## Documents to write/update
+
+* Sphinx documentation ;-) 
+* Examples and tutorials
+* two-pager
+* FOSS4G abstract
+* function abstracts/parameter
+
 # Things discussed
 
 # Things done
