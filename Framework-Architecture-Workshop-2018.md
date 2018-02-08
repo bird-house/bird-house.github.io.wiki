@@ -139,6 +139,7 @@ Travel documents:
     * We may also split Birds by production/project related birds and experimental exploration.
   * New birds (e.g. "goose" for EO processes with satellite data)
   * Integration  of SNAP toolboxes http://forum.step.esa.int/ 
+  * Integration of bias correction method
   * Working on a common WPS security middleware (twitcher). 
   * Extend WPS middleware (twitcher) for job monitoring etc ... (currently phoenix is _misused_ for this).
   * Merge codes from birds forks which can be commonly used ... not project-only specific.
