@@ -105,7 +105,7 @@ Travel documents:
   <th>  </th>
   <th>  </th>
   <th>  </th>
-  <th align="center">Birdhouse VC  <br/>
+  <th align="center"><a href=" https://github.com/bird-house/bird-house.github.io/wiki/Meetings">Birdhouse VC</a> <br/>
   <a href="https://zoom.us/j/451803619">JOIN SESSION</a> </th> 
 </table>​
 
