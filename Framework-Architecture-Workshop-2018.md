@@ -143,6 +143,7 @@ Travel documents:
   * Working on a common WPS security middleware (twitcher). 
   * Extend WPS middleware (twitcher) for job monitoring etc ... (currently phoenix is _misused_ for this).
   * Merge codes from birds forks which can be commonly used ... not project-only specific.
+  * Free Memory test for ocgis
 
 ## Documents to write/update
 
