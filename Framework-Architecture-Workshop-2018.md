@@ -155,6 +155,8 @@ Travel documents:
 
 # Things discussed
 
+https://docs.google.com/document/d/1XVw845EEBswqnBdpCcdzDV4P7_YoiFkR9wmqr8SGTq8/edit# 
+
 # Things done
 
 # Ideas to follow up
