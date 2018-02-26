@@ -19,7 +19,7 @@ In the weeks 19-31 March 2018
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
 * Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
 * Mailing List and Chat: [Community](http://birdhouse.readthedocs.io/en/latest/community.html)
-* [Current Action Items](https://github.com/bird-house/bird-house.github.io/wiki/Meeting-2017-12-19#action-items)
+* [Current Action Items](https://github.com/bird-house/bird-house.github.io/wiki/Meeting-2018-02-15#action-items)
 * Agenda (Draft): [Google Doc]( to be prepared)
 
 ## Previous meetings
