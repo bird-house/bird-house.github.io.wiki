@@ -13,7 +13,14 @@ In the weeks 19-31 March 2018
 
 ## Next Meeting
 
-To be anounced
+In the weeks 19-31 March 2018
+
+* Please vote for next date: [Doodle](https://doodle.com/poll/w9zasisas6w8v8qn )
+* Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
+* Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
+* Mailing List and Chat: [Community](http://birdhouse.readthedocs.io/en/latest/community.html)
+* [Current Action Items](https://github.com/bird-house/bird-house.github.io/wiki/Meeting-2017-12-19#action-items)
+* Agenda (Draft): [Google Doc]( to be prepared)
 
 ## Previous meetings
 
