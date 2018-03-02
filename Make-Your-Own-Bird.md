@@ -1,8 +1,13 @@
-## Use the Baby-Bird Template
+## Use the Birdhouse Cookiecutter Template (the easy way)
 
-... this is in the making. Sorry.
+We have now a Cookiecutter template to create a new bird (PyWPS service). 
+It is the **recommended**  and fastest way to get your own bird:
 
-## Start with an existing Bird
+https://github.com/bird-house/cookiecutter-birdhouse
+
+It is brand-new. Please give feedback and help to improve it. 
+
+## Start with an existing Bird (the hard way ... don't do it)
 
 You can choose one of the existing Birds, fork it, and customize it to your own needs. 
 
