@@ -24,3 +24,7 @@ The formal way to contribute code is recommended for stable/productive code repo
 * Thanks :)
 
 ## Release Cycle
+
+## Links
+
+* [PyWPS Developers Guide](http://pywps.readthedocs.io/en/master/development.html)
