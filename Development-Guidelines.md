@@ -1,4 +1,4 @@
-# Best practices in FOSS development
+## Best practices in FOSS development
 
 * It is agreed that the development guidelines should remain very simple. The typical contribution workflow is to start a branch from the current master (in a fork for external developers) and the pull request is also made to master.
 * New features must have documentation and tests. Some PEP8 requirements (with exceptions, which are described by project) must be followed.
