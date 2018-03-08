@@ -11,9 +11,7 @@ In the weeks 19-31 March 2018
 * Agenda (Draft): [Google Doc]( to be prepared )
 -->
 
-## Next Meeting
-
-Tuesday 20.03. 16:00 UCT  
+## Next Meeting Tuesday 20.03. 16:00 UCT 
 
 * Please vote for next date (closed): [Doodle](https://doodle.com/poll/w9zasisas6w8v8qn )
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
