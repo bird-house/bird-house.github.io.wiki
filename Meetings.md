@@ -10,12 +10,10 @@ In the weeks 19-31 March 2018
 * Agenda (Draft): [Google Doc]( to be prepared )
 -->
 
-## Next Meeting Tuesday 20.03. 16:00 UTC 
+## Next Meeting Tuesday 20.03.2018 16:00 UTC 
 
-* Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
-* Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
-* Mailing List and Chat: [Community](http://birdhouse.readthedocs.io/en/latest/community.html)
 * [Agenda (Draft)](./Meeting-2018-03-20)
+* Mailing List and Chat: [Community](http://birdhouse.readthedocs.io/en/latest/community.html)
 
 ## Previous meetings
 
