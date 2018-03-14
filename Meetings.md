@@ -17,7 +17,8 @@ In the weeks 19-31 March 2018
 * Check your time zone:
 [Tuesday 20 March 2018 16:00h UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2018&month=3&day=20&hour=16&min=0&sec=0&p1=224&p2=75&p3=165&p4=136&p5=267&p6=307&p7=57)
 * Mailing List and Chat: [Community](http://birdhouse.readthedocs.io/en/latest/community.html)
-* [Agenda (Draft)](./Meeting-2018-03-20)
+* Agenda (Draft): [Google Doc](https://docs.google.com/document/d/1_0YCm6mdyXLYU8Yk5YmLIuUT-CmiRPjyvBwx0sPoNV0/edit?usp=sharing)
+* [VC at 2018-03-20](./Meeting-2018-03-20)
 
 ## Previous meetings
 
