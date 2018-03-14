@@ -3,7 +3,7 @@
 
 In the weeks 19-31 March 2018 
 
-* Please vote for next date (closed): [Doodle](https://doodle.com/poll/w9zasisas6w8v8qn )
+* Please vote for next date: [Doodle](https://doodle.com/poll/w9zasisas6w8v8qn )
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
 * Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
 * Mailing List and Chat: [Community](http://birdhouse.readthedocs.io/en/latest/community.html)
@@ -12,8 +12,12 @@ In the weeks 19-31 March 2018
 
 ## Next Meeting Tuesday 20.03.2018 16:00 UTC 
 
-* [Agenda (Draft)](./Meeting-2018-03-20)
+* Please vote for next date (closed): [Doodle](https://doodle.com/poll/w9zasisas6w8v8qn )
+* Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
+* Check your time zone:
+[Tuesday 20 March 2018 16:00h UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2018&month=3&day=20&hour=16&min=0&sec=0&p1=224&p2=75&p3=165&p4=136&p5=267&p6=307&p7=57)
 * Mailing List and Chat: [Community](http://birdhouse.readthedocs.io/en/latest/community.html)
+* [Agenda (Draft)](./Meeting-2018-03-20)
 
 ## Previous meetings
 
