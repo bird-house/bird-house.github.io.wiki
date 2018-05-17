@@ -12,7 +12,7 @@ In the weeks XX-XX XXXX 2018
 
 ## Planing of next Video Conference
 
-In the weeks 14-25 May 2018 
+#Thursday 24. Mai 18:00 UCT 
 
 * Please vote for next date: [Doodle]( https://doodle.com/poll/4xr6p6xyvzgevq37 )
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
