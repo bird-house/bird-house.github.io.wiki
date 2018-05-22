@@ -16,7 +16,7 @@ In the weeks XX-XX XXXX 2018
 
 * Please vote for next date (closed): [Doodle]( https://doodle.com/poll/4xr6p6xyvzgevq37 )
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
-* Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
+* Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2018&month=5&day=24&hour=18&min=0&sec=0&p1=224&p2=75&p3=165&p4=136&p5=267&p6=307&p7=57)
 * Mailing List and Chat: [Community](http://birdhouse.readthedocs.io/en/latest/community.html)
 * Agenda (Draft): [Google Doc]( https://docs.google.com/document/d/11w0YpKqi2Ow1xncsWmJGg4CG3z7SiyGVoefc3_-Ru1g/edit?usp=sharing )
 
