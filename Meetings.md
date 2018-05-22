@@ -14,6 +14,8 @@ In the weeks XX-XX XXXX 2018
 
 # Thursday 24. Mai 18:00 UTC
 
+* [VC at 2018-05-24](./Meeting-2018-05-24)
+
 * Please vote for next date (closed): [Doodle]( https://doodle.com/poll/4xr6p6xyvzgevq37 )
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
 * Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
