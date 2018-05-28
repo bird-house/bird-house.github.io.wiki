@@ -20,6 +20,11 @@ In the weeks XX-XX XXXX 2018
 * Mailing List and Chat: [Community](http://birdhouse.readthedocs.io/en/latest/community.html)
 * Agenda (Draft): [Google Doc]( https://docs.google.com/document/d/11w0YpKqi2Ow1xncsWmJGg4CG3z7SiyGVoefc3_-Ru1g/edit?usp=sharing )
 
+## Minutes
+[Google Doc]( https://docs.google.com/document/d/11w0YpKqi2Ow1xncsWmJGg4CG3z7SiyGVoefc3_-Ru1g/edit?usp=sharing )
+
+## Action Items
+
 ## Previous meetings
 * [VC at 2018-03-20](./Meeting-2018-03-20)
 * [VC at 2018-02-15](./Meeting-2018-02-15)
