@@ -1,7 +1,7 @@
 
 ## Planing of next Video Conference
 
-In the weeks XX-XX XXXX 2018 
+In the weeks of August 13 or 20 2018 
 
 * Please vote for next date: [Doodle]( to be prepared )
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
