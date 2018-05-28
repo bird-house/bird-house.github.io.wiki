@@ -24,6 +24,7 @@ In the weeks XX-XX XXXX 2018
 [Google Doc]( https://docs.google.com/document/d/11w0YpKqi2Ow1xncsWmJGg4CG3z7SiyGVoefc3_-Ru1g/edit?usp=sharing )
 
 ## Action Items
+See https://github.com/orgs/bird-house/projects/3
 
 ## Previous meetings
 * [VC at 2018-03-20](./Meeting-2018-03-20)
