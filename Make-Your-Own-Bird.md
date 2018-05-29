@@ -1,4 +1,4 @@
-## Use the Birdhouse Cookiecutter Template (the easy way)
+## Use the Birdhouse Cookiecutter Template
 
 We have now a Cookiecutter template to create a new bird (PyWPS service). 
 It is the **recommended**  and fastest way to get your own bird:
