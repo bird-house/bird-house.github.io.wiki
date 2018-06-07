@@ -1,16 +1,6 @@
 
-## Planing of next Video Conference
-
-In the weeks of August 13 or 20 2018 
-
-* Please vote for next date: [Doodle]( to be prepared )
-* Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
-* Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
-* Mailing List and Chat: [Community](http://birdhouse.readthedocs.io/en/latest/community.html)
-* Agenda (Draft): [Google Doc](  to be prepared  )
-
-
 <!-- Hi Carsten, Nils. I was not sure if I could delete this...
+     Hi David, thats just the template
 ## Next Video Conference
 * Please vote for next date (closed): [Doodle]( https://doodle.com/poll/4xr6p6xyvzgevq37 )
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
@@ -18,6 +8,17 @@ In the weeks of August 13 or 20 2018
 * Mailing List and Chat: [Community](http://birdhouse.readthedocs.io/en/latest/community.html)
 * Agenda (Draft): [Google Doc]( https://docs.google.com/document/d/11w0YpKqi2Ow1xncsWmJGg4CG3z7SiyGVoefc3_-Ru1g/edit?usp=sharing )
 -->
+
+
+## Planing of next Video Conference
+
+In the weeks of August 13 or 20 2018 
+
+* Please vote for next date: [Doodle]( https://doodle.com/poll/8sy5yrp6u5x4dqav )
+* Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
+* Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
+* Mailing List and Chat: [Community](http://birdhouse.readthedocs.io/en/latest/community.html)
+* Agenda (Draft): [Google Doc](  https://docs.google.com/document/d/1h2V__mFpHUBAuTboGH_y9v_HqytWJhWYbNigR6TQuPU/edit  )
 
 ## Previous meetings
 
