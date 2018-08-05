@@ -12,9 +12,9 @@
 
 ## Planing of next Video Conference
 
-In the weeks of August 13 or 20 2018 
+Monday 20.Aug 16:00 UTC 
 
-* Please vote for next date: [Doodle]( https://doodle.com/poll/8sy5yrp6u5x4dqav )
+* Please vote for next date (closed): [Doodle]( https://doodle.com/poll/8sy5yrp6u5x4dqav )
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
 * Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
 * Mailing List and Chat: [Community](http://birdhouse.readthedocs.io/en/latest/community.html)
