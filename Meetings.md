@@ -11,6 +11,7 @@
 
 ## Previous meetings
 
+* [VC on 2018-08-20](./Meeting-2018-08-20)
 * [VC on 2018-05-24](./Meeting-2018-05-24)
 * [VC on 2018-03-20](./Meeting-2018-03-20)
 * [VC on 2018-02-15](./Meeting-2018-02-15)
