@@ -1,13 +1,20 @@
-<!-- ## Planing of next Video Conference -->
-## Next VC
+## Planing of next Video Conference
+<!-- ## Next VC -->
 
+September/October 2018.
+
+<!--
 [Monday 20 August 2018 16:00h UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2018&month=8&day=20&hour=16&min=0&sec=0&p1=224&p2=75&p3=165&p4=136&p5=267&p6=307&p7=242&p8=57) 
-
+-->
+<!--
 * Please vote for next date (closed): [Doodle]( https://doodle.com/poll/8sy5yrp6u5x4dqav )
+-->
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
 * Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
 * Mailing List and Chat: [Community](http://birdhouse.readthedocs.io/en/latest/community.html)
+<!--
 * Agenda (Draft): [Google Doc](  https://docs.google.com/document/d/1h2V__mFpHUBAuTboGH_y9v_HqytWJhWYbNigR6TQuPU/edit  )
+-->
 
 ## Previous meetings
 
