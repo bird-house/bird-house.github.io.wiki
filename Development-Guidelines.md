@@ -17,7 +17,7 @@ The formal way to contribute code is recommended for stable/productive code repo
 * Open an issue on GitHub at this repository, lets say you have issue number 7.
 * Either fork the repository or add your personal development branch if you have the access rights.
 * When your contribution is ready open an *issue* branch with a name like `issue-7-short-descrption`.
-* Merge the code with parts you want to contribute to this *issue* branch. It should not have to many commits. You may use [git-cherrypick](https://www.git-scm.com/docs/git-cherry-pick/) to select commits or [git-merge-squash](https://git-scm.com/docs/git-merge#git-merge---squash) reduce all commits to a single one.
+* Merge the code with parts you want to contribute to this *issue* branch. It should not have to many commits. You may use [git-cherrypick](https://www.git-scm.com/docs/git-cherry-pick/) to select commits or [git-merge-squash](https://git-scm.com/docs/git-merge#git-merge---squash) to reduce all commits to a single one.
 * Provide a pull-request (PR) with a reference to your ticket. 
 * Ask for review.
 * When the review process has finished the PR will be merged. By using `fix #7` in the merge comment the issue gets closed automatically.
