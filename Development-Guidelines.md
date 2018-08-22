@@ -9,6 +9,45 @@
 
 ## Contribute Code
 
+### My personal workflow 
+
+* I keep the `master` branch of my fork in sync with the `upstream` repo (`master` is a mirror of `upstream/master`). 
+```
+$ git remote -v  # check available remotes and add one if needed
+upstream
+$ git checkout master
+$ git fetch upstream master
+$ git merge upstream/master
+$ git push
+```
+
+* I'm using `dev` branches for my developments.
+```
+$ git checkout pingudev
+# here I'm free to do what I like ...
+```
+* I'm using `issue` branches to provide pull-requests. Usually they are created from `master` with a `squash-merge` from a `dev` branch:
+```
+$ git checkout master
+$ git checkout -b issue-7-fix-docu
+$ git merge --squash pingudev
+$ git push
+```
+
+When the pull request is merged I can safely remove the `issue` branch:
+```
+$ git branch -D issue-7-fix-docu
+$ git fetch -p
+# and sync master like above to get the PR into your local fork.
+```
+
+... and I like to reset my `dev` branch:
+```
+$ git checkout pingudev
+$ git reset --hard master
+$ git push -f
+```
+
 ### The formal way
 
 The formal way to contribute code is recommended for stable/productive code repositories which have two or more developers:
