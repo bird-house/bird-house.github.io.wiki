@@ -18,7 +18,6 @@ This Wiki provides an area for supporting information that frequently changes li
 
 * Release Plans
 * [Project Governance / Oversight](./Governance)
-* [Make your own Bird](./Make-Your-Own-Bird)
 * [Development Guidelines](./Development-Guidelines)
 
 ## Links
