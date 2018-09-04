@@ -1,6 +1,6 @@
 ## Planing of next Video Conference
 
-# Upcoming Video Conferences are anounced over the [chat room](https://gitter.im/bird-house/birdhouse)
+* Upcoming Video Conferences are anounced over the [chat room](https://gitter.im/bird-house/birdhouse)
 
 <!--
 ## Next VC
