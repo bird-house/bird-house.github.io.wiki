@@ -1,6 +1,8 @@
 ## Planing of next Video Conference
 <!-- ## Next VC -->
 
+Upcoming Video Conferences are anounced over the [chat room](https://gitter.im/bird-house/birdhouse)
+
 September/October 2018.
 
 <!--
