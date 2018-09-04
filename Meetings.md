@@ -15,7 +15,7 @@ September/October 2018.
 * Please vote for next date: [Doodle]( https://doodle.com/poll/3sdun4sgrsgqkgf8 )
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
 * Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
-* Chat: [Community](http://birdhouse.readthedocs.io/en/latest/community.html)
+* News and Chat: [Community](http://birdhouse.readthedocs.io/en/latest/community.html)
 * Agenda (Draft): [Google Doc](  https://docs.google.com/document/d/1b81DZBgwEMMQmX-4wQyLWIWxyoE-ZQHda3p6TlJm3JI/edit )
 
 ## Previous meetings
