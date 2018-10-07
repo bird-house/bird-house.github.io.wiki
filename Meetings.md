@@ -12,7 +12,7 @@ In Dezember (befor or after AGU)
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
 * Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
 * News and Chat: [Community](http://birdhouse.readthedocs.io/en/latest/community.html)
-* Agenda (Draft): [Google Doc](  )
+* Agenda (Draft): [Google Doc]( https://docs.google.com/document/d/1L-OhKSz_1XC0E1vm3GcRDcJokAuewmvhIjHfvu-Hi-Q/edit?usp=sharing )
 
 ## Previous meetings
 * [VC on 2018-10-05](./Meeting-2018-10-05)
