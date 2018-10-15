@@ -6,7 +6,7 @@
 ## Next VC
 -->
 
-In Dezember (befor or after AGU)
+In Dezember (before or after AGU)
 
 * Please vote for next date: [Doodle]( https://doodle.com/poll/dmpefpe9sx75cdb9 )
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
