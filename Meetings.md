@@ -2,11 +2,9 @@
 
 ### Upcoming Video Conferences are anounced over the [chat room](https://gitter.im/bird-house/birdhouse)
 
-<!--
 ## Next VC
--->
 
-In Dezember (before or after AGU)
+# Monday 17.Dec 17:00 UTC  
 
 * Please vote for next date: [Doodle]( https://doodle.com/poll/dmpefpe9sx75cdb9 )
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
