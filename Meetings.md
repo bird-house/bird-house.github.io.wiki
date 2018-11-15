@@ -4,7 +4,7 @@
 
 ## Next VC 
 
-Scheduled time: 
+Scheduled time (use the link to check your time zone):
 [Monday 17. Dec 17:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20181217T17&p1=1440)
 
 * Please vote for next date: [Doodle(closed)]( https://doodle.com/poll/dmpefpe9sx75cdb9 )
