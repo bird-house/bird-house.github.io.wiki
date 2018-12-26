@@ -4,10 +4,10 @@
 
 ## Next VC 
 Next meeting will be Jan/Feb. 
--->
+<!---
 Scheduled time (use the link to check your time zone):
 [Monday 17. Dec 17:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20181217T17&p1=1440)
-<--
+---!>
 
 
 * Please vote for next date: [Doodle]( https://doodle.com/poll/a9fzn27xar64d8vt )
