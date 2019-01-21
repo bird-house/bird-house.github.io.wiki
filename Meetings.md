@@ -3,7 +3,7 @@
 **Note**: Upcoming Video Conferences are announced over the [chat room](https://gitter.im/bird-house/birdhouse)
 
 ## Next VC 
-Next meeting will be ** Monday JAN 28 16:00 UCT **. 
+Next meeting will be **Monday JAN 28 16:00 UCT**. 
 <!---
 Scheduled time (use the link to check your time zone):
 [Monday 17. Dec 17:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20181217T17&p1=1440)
