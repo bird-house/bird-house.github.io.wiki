@@ -3,14 +3,14 @@
 **Note**: Upcoming Video Conferences are announced over the [chat room](https://gitter.im/bird-house/birdhouse)
 
 ## Next VC 
-Next meeting will be Jan/Feb. 
+Next meeting will be ** Monday JAN 28 16:00 UCT **. 
 <!---
 Scheduled time (use the link to check your time zone):
 [Monday 17. Dec 17:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20181217T17&p1=1440)
 -->
 
 
-* Please vote for next date: [Doodle]( https://doodle.com/poll/a9fzn27xar64d8vt )
+* Please vote for next date: [Doodle (closed)]( https://doodle.com/poll/a9fzn27xar64d8vt )
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
 * Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
 * News and Chat: [Communication](https://birdhouse.readthedocs.io/en/latest/communication.html)
