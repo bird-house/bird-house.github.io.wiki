@@ -10,13 +10,13 @@ Scheduled time (use the link to check your time zone):
 -->
 
 
-* Please vote for next date: [Doodle (closed)]( https://doodle.com/poll/a9fzn27xar64d8vt )
+* Please vote for next date: [Doodle]( https://doodle.com/poll/m3g72wqct95kbng8 )
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
 * Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
 * News and Chat: [Communication](https://birdhouse.readthedocs.io/en/latest/communication.html)
-* Agenda (Draft): [Google Doc](https://docs.google.com/document/d/1DN50Qh3jDMhy-_0NmBtKNhH7YjVAOrcZeVkezbq_7jk/edit?usp=sharing)
+* Agenda (Draft): [Google Doc](https://docs.google.com/document/d/1E1lQX1BKzKZnLHYUl7HBUh0K4vyrXVpUXOc1RZBdHH0/edit)
 
-https://doodle.com/poll/m3g72wqct95kbng8
+
 
 ## Previous meetings
 * [VC on 2019-01-28](./Meeting-2019-01-28)
