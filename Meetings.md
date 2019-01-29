@@ -16,8 +16,10 @@ Scheduled time (use the link to check your time zone):
 * News and Chat: [Communication](https://birdhouse.readthedocs.io/en/latest/communication.html)
 * Agenda (Draft): [Google Doc](https://docs.google.com/document/d/1DN50Qh3jDMhy-_0NmBtKNhH7YjVAOrcZeVkezbq_7jk/edit?usp=sharing)
 
+https://doodle.com/poll/m3g72wqct95kbng8
 
 ## Previous meetings
+* [VC on 2019-01-28](./Meeting-2019-01-28)
 * [VC on 2018-12-17](./Meeting-2018-12-17)
 * [VC on 2018-10-05](./Meeting-2018-10-05)
 * [VC on 2018-08-20](./Meeting-2018-08-20)
