@@ -4,7 +4,7 @@
 
 ## Next VC 
 
-Scheduled time (use the link to check your time zone):
+Scheduled time:
 [Monday 29. Apr 15:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20190429T15&p1=1440&ah=1)
 
 * Please vote for next date: [Doodle (closed)]( https://doodle.com/poll/m3g72wqct95kbng8 )
