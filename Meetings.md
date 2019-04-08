@@ -1,7 +1,8 @@
 ## Planing of next Video Conference
 
 **Note**: Upcoming Video Conferences are announced over the [chat room](https://gitter.im/bird-house/birdhouse)
-          and per email. [Let us know if you like to be notified] (https://birdhouse.readthedocs.io/en/latest/communication.html). 
+
+          and per email. [Let us know if you like to be notified](https://birdhouse.readthedocs.io/en/latest/communication.html). 
 
 ## Next VC 
 
