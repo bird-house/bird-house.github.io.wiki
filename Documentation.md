@@ -4,6 +4,7 @@ A list of all documentation links and tutorials related to the Bird-house projec
 * https://birdhouse.readthedocs.io/en/latest/ Main documentation (https://github.com/bird-house/birdhouse-docs)
 * https://ouranosinc.github.io/pavics-sdi/ PAVICS documentation (https://github.com/Ouranosinc/pavics-sdi/)
 * https://github.com/bird-house/notebooks Collection of notebooks
+* https://birdhouse-workshop.readthedocs.io/en/latest/ Workshop material (https://github.com/bird-house/birdhouse-workshop)
 
 Every bird built using the cookie-cutter minimally has a documentation consisting of: 
 * [Installation](https://github.com/bird-house/cookiecutter-birdhouse/blob/master/%7B%7Bcookiecutter.project_repo_name%7D%7D/docs/source/installation.rst)
@@ -12,20 +13,46 @@ Every bird built using the cookie-cutter minimally has a documentation consistin
 * Processes
 
 Some birds have additional documentation: 
-# Emu 
-* [Tutorial: using Docker](https://github.com/bird-house/emu/blob/master/docs/source/tutorial/using_docker.rst)
-* [Tutorial: using postgres database](https://github.com/bird-house/emu/blob/master/docs/source/tutorial/using_postgres.rst)
 
-# Birdy
+## Bird-feeder
+Not based on cookie-cutter
+* [Readme](https://github.com/bird-house/bird-feeder/blob/master/README.rst)
+
+## Birdy
 * Tutorial
 * Usage
 * [Notebook examples](https://github.com/bird-house/birdy/tree/master/notebooks)
 
-# FlyingPigeon
+## Blackswan
+
+## Eggshell
+* [Usage](https://github.com/bird-house/eggshell/blob/master/docs/source/usage.rst)
+
+## Emu 
+* [Tutorial: using Docker](https://github.com/bird-house/emu/blob/master/docs/source/tutorial/using_docker.rst)
+* [Tutorial: using postgres database](https://github.com/bird-house/emu/blob/master/docs/source/tutorial/using_postgres.rst)
+
+## Finch
+
+## FlyingPigeon
 * [Shapefile preparation](https://github.com/bird-house/flyingpigeon/blob/master/docs/source/preparation.rst)
 * [User Guide](https://github.com/bird-house/flyingpigeon/blob/master/docs/source/user_guide.rst)
 
-# Twitcher
+## Hummingbird
+* [Example: Using Docker](https://github.com/bird-house/hummingbird/blob/master/docs/source/examples.rst)
+
+## Kingfisher
+
+## Malleefowl
+
+## Pelican
+
+## Pyramid-Phoenix
+* [User Guide](https://github.com/bird-house/pyramid-phoenix/blob/master/docs/source/user_guide.rst)
+* [Tutorials](https://github.com/bird-house/pyramid-phoenix/blob/master/docs/source/tutorial.rst)
+* [Troubleshooting](https://github.com/bird-house/pyramid-phoenix/blob/master/docs/source/troubleshooting.rst)
+
+## Twitcher
 * [Overview](https://github.com/bird-house/twitcher/blob/master/docs/source/overview.rst)
 * [Useful Links](https://github.com/bird-house/twitcher/blob/master/docs/source/appendix.rst)
 * [Running](https://github.com/bird-house/twitcher/blob/master/docs/source/running.rst)
