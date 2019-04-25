@@ -1,0 +1,33 @@
+A list of all documentation links and tutorials related to the Bird-house project. This is the first step into the integration of those sources. 
+
+* http://bird-house.github.io/ Home page for the whole project (https://github.com/bird-house/bird-house.github.io)
+* https://birdhouse.readthedocs.io/en/latest/ Main documentation (https://github.com/bird-house/birdhouse-docs)
+* https://ouranosinc.github.io/pavics-sdi/ PAVICS documentation (https://github.com/Ouranosinc/pavics-sdi/)
+* https://github.com/bird-house/notebooks Collection of notebooks
+
+Every bird built using the cookie-cutter minimally has a documentation consisting of: 
+* [Installation](https://github.com/bird-house/cookiecutter-birdhouse/blob/master/%7B%7Bcookiecutter.project_repo_name%7D%7D/docs/source/installation.rst)
+* [Configuration](https://github.com/bird-house/cookiecutter-birdhouse/blob/master/%7B%7Bcookiecutter.project_repo_name%7D%7D/docs/source/configuration.rst)
+* [Developer Guide](https://github.com/bird-house/cookiecutter-birdhouse/blob/master/%7B%7Bcookiecutter.project_repo_name%7D%7D/docs/source/dev_guide.rst)
+* Processes
+
+Some birds have additional documentation: 
+# Emu 
+* [Tutorial: using Docker](https://github.com/bird-house/emu/blob/master/docs/source/tutorial/using_docker.rst)
+* [Tutorial: using postgres database](https://github.com/bird-house/emu/blob/master/docs/source/tutorial/using_postgres.rst)
+
+# Birdy
+* Tutorial
+* Usage
+* [Notebook examples](https://github.com/bird-house/birdy/tree/master/notebooks)
+
+# FlyingPigeon
+* [Shapefile preparation](https://github.com/bird-house/flyingpigeon/blob/master/docs/source/preparation.rst)
+* [User Guide](https://github.com/bird-house/flyingpigeon/blob/master/docs/source/user_guide.rst)
+
+# Twitcher
+* [Overview](https://github.com/bird-house/twitcher/blob/master/docs/source/overview.rst)
+* [Useful Links](https://github.com/bird-house/twitcher/blob/master/docs/source/appendix.rst)
+* [Running](https://github.com/bird-house/twitcher/blob/master/docs/source/running.rst)
+* [Tutorial](https://github.com/bird-house/twitcher/blob/master/docs/source/tutorial.rst)
+* [Notebooks](https://github.com/bird-house/twitcher/tree/master/notebooks)
