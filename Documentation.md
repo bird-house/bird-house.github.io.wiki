@@ -1,7 +1,7 @@
 A list of all documentation links and tutorials related to the Bird-house project. This is the first step into the integration of those sources. 
 
-* http://bird-house.github.io/ Home page for the whole project (https://github.com/bird-house/bird-house.github.io)
-* https://birdhouse.readthedocs.io/en/latest/ Main documentation (https://github.com/bird-house/birdhouse-docs)
+* http://bird-house.github.io/ [Home page for the whole project](https://github.com/bird-house/bird-house.github.io) It includes links to sub-projects, link to demo Phoenix instance and link to the full docs.
+* https://birdhouse.readthedocs.io/en/latest/ [Main documentation](https://github.com/bird-house/birdhouse-docs) This describes the architecture (server, client), guidelines (user, developer, admin), communication means, projects using birdhouse, publications, release notes, license, glossary and useful links. 
 * https://ouranosinc.github.io/pavics-sdi/ PAVICS documentation (https://github.com/Ouranosinc/pavics-sdi/)
 * https://github.com/bird-house/notebooks Collection of notebooks
 * https://birdhouse-workshop.readthedocs.io/en/latest/ Workshop material (https://github.com/bird-house/birdhouse-workshop)
