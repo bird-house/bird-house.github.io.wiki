@@ -5,14 +5,14 @@
 ## Next VC 
 
 Scheduled time:
-[**Monday 29. Apr 15:00 UTC**](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20190429T15&p1=1440&ah=1)
 
-* Please vote for next date: [Doodle (closed)]( https://doodle.com/poll/m3g72wqct95kbng8 )
+Will be in June. 
+
+* Please vote for next date: [Doodle]( https://doodle.com/poll/h9upiaevcw9sixnb )
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
 * Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
 * News and Chat: [Communication](https://birdhouse.readthedocs.io/en/latest/communication.html)
-* Agenda (Draft): [Google Doc](https://docs.google.com/document/d/1E1lQX1BKzKZnLHYUl7HBUh0K4vyrXVpUXOc1RZBdHH0/edit)
-
+* Agenda (Draft): [Google Doc](https://docs.google.com/document/d/1HNv3L0QTsidOYBisOshSEfodZztPc76VpZ12PjSDzGY/edit?usp=sharing)
 
 
 ## Previous meetings
