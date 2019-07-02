@@ -6,13 +6,13 @@
 
 Scheduled time:
 
-Will be in June. 
+Will be in September. 
 
-* Please vote for next date: [Doodle]( https://doodle.com/poll/h9upiaevcw9sixnb )
+* Please vote for next date: [Doodle]( https://doodle.com/poll/y5mg3d9hkudznndk )
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
 * Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
 * News and Chat: [Communication](https://birdhouse.readthedocs.io/en/latest/communication.html)
-* Agenda (Draft): [Google Doc](https://docs.google.com/document/d/1HNv3L0QTsidOYBisOshSEfodZztPc76VpZ12PjSDzGY/edit?usp=sharing)
+* Agenda (Draft): [Google Doc](https://docs.google.com/document/d/1L-_9KjNWUL5DUBdMF330X9JSvuRrI19oe7hKRUrrKJ0/edit)
 
 
 ## Previous meetings
