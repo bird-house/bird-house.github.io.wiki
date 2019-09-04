@@ -6,9 +6,9 @@
 
 Scheduled time:
 
-Will be in September. 
+**Thursday 26.Sep 15:00-16:00 UTC**
 
-* Please vote for next date: [Doodle]( https://doodle.com/poll/y5mg3d9hkudznndk )
+* Please vote for next date (closed): [Doodle]( https://doodle.com/poll/y5mg3d9hkudznndk )
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
 * Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
 * News and Chat: [Communication](https://birdhouse.readthedocs.io/en/latest/communication.html)
