@@ -16,6 +16,7 @@ Scheduled time:
 
 
 ## Previous meetings
+* [VC on 2019-06-25](./Meeting-2019-09-25)
 * [VC on 2019-06-25](./Meeting-2019-06-25)
 * [VC on 2019-04-29](./Meeting-2019-04-29)
 * [VC on 2019-01-28](./Meeting-2019-01-28)
