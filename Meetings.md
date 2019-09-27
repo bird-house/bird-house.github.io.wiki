@@ -6,13 +6,13 @@
 
 Scheduled time:
 
-**Thursday 26.Sep 15:00-16:00 UTC**
+** Will be in December, please make your vote at the doodle**
 
-* Please vote for next date (closed): [Doodle]( https://doodle.com/poll/y5mg3d9hkudznndk )
+* Please vote for next date: [Doodle]( https://doodle.com/poll/irkxqekh9c9i3mr8 )
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
 * Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
 * News and Chat: [Communication](https://birdhouse.readthedocs.io/en/latest/communication.html)
-* Agenda (Draft): [Google Doc](https://docs.google.com/document/d/1L-_9KjNWUL5DUBdMF330X9JSvuRrI19oe7hKRUrrKJ0/edit)
+* Agenda (Draft): [Google Doc](https://docs.google.com/document/d/1x1SYLL1Zps7TSvMbWM4zp6MalrBZm7wV6izf5fgXPZI/edit)
 
 
 ## Previous meetings
