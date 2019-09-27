@@ -6,7 +6,7 @@
 
 Scheduled time:
 
-** Will be in December, please make your vote at the doodle**
+**Will be in December, please make your vote at the doodle**
 
 * Please vote for next date: [Doodle]( https://doodle.com/poll/irkxqekh9c9i3mr8 )
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
