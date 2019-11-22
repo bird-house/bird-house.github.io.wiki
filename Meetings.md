@@ -6,9 +6,9 @@
 
 Scheduled time:
 
-**Will be in December, please make your vote at the doodle**
+**Monday 09. Dec 15:00-16:00 UTC**
 
-* Please vote for next date: [Doodle]( https://doodle.com/poll/irkxqekh9c9i3mr8 )
+* Please vote for next date (closed): [Doodle]( https://doodle.com/poll/irkxqekh9c9i3mr8 )
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
 * Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
 * News and Chat: [Communication](https://birdhouse.readthedocs.io/en/latest/communication.html)
