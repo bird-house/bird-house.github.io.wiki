@@ -6,7 +6,7 @@
 
 Scheduled time:
 
-** Planed for March **
+**Planed for March**
 
 * Please vote for next date: [Doodle]( https://doodle.com/poll/6eknfkardx5tihq4 )
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
