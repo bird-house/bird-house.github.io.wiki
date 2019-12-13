@@ -8,11 +8,11 @@ Scheduled time:
 
 **Monday 09. Dec 15:00-16:00 UTC**
 
-* Please vote for next date (closed): [Doodle]( https://doodle.com/poll/irkxqekh9c9i3mr8 )
+* Please vote for next date: [Doodle]( https://doodle.com/poll/6eknfkardx5tihq4 )
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
 * Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
 * News and Chat: [Communication](https://birdhouse.readthedocs.io/en/latest/communication.html)
-* Agenda (Draft): [Google Doc](https://docs.google.com/document/d/1x1SYLL1Zps7TSvMbWM4zp6MalrBZm7wV6izf5fgXPZI/edit)
+* Agenda (Draft): [Google Doc](https://docs.google.com/document/d/1AcDMmGCGvAzoY9oxGug8ilErZZ4CGaIoidCaWHBMWEU/edit)
 
 
 ## Previous meetings
