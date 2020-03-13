@@ -6,16 +6,17 @@
 
 Scheduled time:
 
-**Planed for March**
+**Planed for May**
 
-* Please vote for next date: [Doodle]( https://doodle.com/poll/6eknfkardx5tihq4 )
+* Please vote for next date: [Doodle]( https://doodle.com/poll/2d43eytbsqnc47n3 )
 * Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
 * Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
 * News and Chat: [Communication](https://birdhouse.readthedocs.io/en/latest/communication.html)
-* Agenda (Draft): [Google Doc](https://docs.google.com/document/d/1AcDMmGCGvAzoY9oxGug8ilErZZ4CGaIoidCaWHBMWEU/edit)
+* Agenda (Draft): [Google Doc](https://docs.google.com/document/d/126I89mOkHBVbJ5PZxuLAzeSMnhbWMfyJiyBaS0LAubM/edit)
 
 
 ## Previous meetings
+* [VC on 2020-03-03](./Meeting-2020-03-03)
 * [VC on 2019-12-09](./Meeting-2019-12-09)
 * [VC on 2019-09-25](./Meeting-2019-09-25)
 * [VC on 2019-06-25](./Meeting-2019-06-25)
