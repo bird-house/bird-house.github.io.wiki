@@ -7,7 +7,7 @@
 Scheduled time:  **Planed for May**
 
 * Please vote for next date: [Doodle]( https://doodle.com/poll/2d43eytbsqnc47n3 )
-* Location: [GotoMeeting](https://app.gotomeeting.com/?meetingId=730595141)
+* Location: [GotoMeeting](https://global.gotomeeting.com/join/751237301)
 * Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
 * News and Chat: [Communication](https://birdhouse.readthedocs.io/en/latest/communication.html)
 * Agenda (Draft): [Google Doc](https://docs.google.com/document/d/126I89mOkHBVbJ5PZxuLAzeSMnhbWMfyJiyBaS0LAubM/edit)
