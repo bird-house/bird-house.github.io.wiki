@@ -4,7 +4,7 @@
 
 ## Next VC 
 
-Scheduled time:  **Planed for May**
+Scheduled time:  **Monday 04.MAY 15:00-16:00h UTC**
 
 * Please vote for next date: [Doodle]( https://doodle.com/poll/2d43eytbsqnc47n3 )
 * Location: [GotoMeeting](https://global.gotomeeting.com/join/751237301)
