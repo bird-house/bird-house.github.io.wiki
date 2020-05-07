@@ -4,16 +4,17 @@
 
 ## Next VC 
 
-Scheduled time:  **Monday 04.MAY 15:00-16:00h UTC**
+Scheduled time:  July 
 
-* Please vote for next date: [Doodle]( https://doodle.com/poll/2d43eytbsqnc47n3 )
+* Please vote for next date: [Doodle]( https://doodle.com/poll/k9ki95ebw9i6w89f )
 * Location: [GotoMeeting](https://global.gotomeeting.com/join/751237301)
 * Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
 * News and Chat: [Communication](https://birdhouse.readthedocs.io/en/latest/communication.html)
-* Agenda (Draft): [Google Doc](https://docs.google.com/document/d/126I89mOkHBVbJ5PZxuLAzeSMnhbWMfyJiyBaS0LAubM/edit)
+* Agenda (Draft): [Google Doc](https://docs.google.com/document/d/19qkmsgc3R2hSwTEEwzOCShW11gzarYkHLTPJwqrr-l0/edit?usp=sharing)
 
 
 ## Previous meetings
+* [VC on 2020-05-04](./Meeting-2020-05-04)
 * [VC on 2020-03-03](./Meeting-2020-03-03)
 * [VC on 2019-12-09](./Meeting-2019-12-09)
 * [VC on 2019-09-25](./Meeting-2019-09-25)
