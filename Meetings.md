@@ -4,7 +4,7 @@
 
 ## Next VC 
 
-Scheduled time:  July 
+Scheduled time:  Aug/Sep
 
 * Please vote for next date: [Doodle]( https://doodle.com/poll/k9ki95ebw9i6w89f )
 * Location: [GotoMeeting](https://global.gotomeeting.com/join/751237301)
