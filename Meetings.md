@@ -4,16 +4,16 @@
 
 ## Next VC 
 
-Scheduled time: Dec 3 THU 19:00-20:00 UCT
+Scheduled time: Feb 2021
 
-* Please vote for next date: [Doodle closed]( https://doodle.com/poll/kpdtt3r4dsyy7eg7 )
+* Please vote for next date:( https://doodle.com/poll/qr3wvmpt33d7ycv9 )
 * Location: [GotoMeeting](https://global.gotomeeting.com/join/751237301)
 * Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
 * News and Chat: [Communication](https://birdhouse.readthedocs.io/en/latest/communication.html)
-* Agenda (Draft): [Google Doc](https://docs.google.com/document/d/1m9W7VSoda51rGwyyN-fhxdR8HDBcsgiclbmgyyYmyG8/edit)
-
+* Agenda (Draft): [Google Doc](https://docs.google.com/document/d/1JTaDVgstcZTzwSOfBMV94Rvc0RsPHHp7jSs4NXvk2q0/edit)
 
 ## Previous meetings
+* [VC on 2020-12-03](./Meeting-2020-12-03)
 * [VC on 2020-09-01](./Meeting-2020-09-01)
 * [VC on 2020-05-04](./Meeting-2020-05-04)
 * [VC on 2020-03-03](./Meeting-2020-03-03)
