@@ -4,9 +4,9 @@
 
 ## Next VC 
 
-Scheduled time: Feb 2021
+Scheduled time: THU 16.Feb 16:00-17:00 UCT
 
-* Please vote for next date:( https://doodle.com/poll/qr3wvmpt33d7ycv9 )
+* Please vote for next date[closed]:( https://doodle.com/poll/qr3wvmpt33d7ycv9 )
 * Location: [GotoMeeting](https://global.gotomeeting.com/join/751237301)
 * Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
 * News and Chat: [Communication](https://birdhouse.readthedocs.io/en/latest/communication.html)
