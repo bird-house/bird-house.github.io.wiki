@@ -4,7 +4,7 @@
 
 ## Next VC 
 
-Scheduled time: THU 16.Feb 16:00-17:00 UCT
+Scheduled time: THU 16.Feb 15:00-16:00 UCT
 
 * Please vote for next date[closed]:( https://doodle.com/poll/qr3wvmpt33d7ycv9 )
 * Location: [GotoMeeting](https://global.gotomeeting.com/join/751237301)
