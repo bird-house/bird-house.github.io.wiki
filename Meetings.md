@@ -4,15 +4,17 @@
 
 ## Next VC 
 
-Scheduled time: THU 16.Feb 15:00-16:00 UTC
+Scheduled time: April
 
-* Please vote for next date[closed]:( https://doodle.com/poll/qr3wvmpt33d7ycv9 )
+* Please vote for next date:( https://doodle.com/poll/ui7dbs3sur2fw9gg )
 * Location: [GotoMeeting](https://global.gotomeeting.com/join/751237301)
 * Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
 * News and Chat: [Communication](https://birdhouse.readthedocs.io/en/latest/communication.html)
-* Agenda (Draft): [Google Doc](https://docs.google.com/document/d/1JTaDVgstcZTzwSOfBMV94Rvc0RsPHHp7jSs4NXvk2q0/edit)
+* Agenda (Draft): [Google Doc](https://docs.google.com/document/d/1PxVhWKdPN29RemxTlS3npIDmZe8SxlZH97KFDe4o2c8/edit?usp=sharing)
+
 
 ## Previous meetings
+* [VC on 2021-02-16](./Meeting-2021-02-16)
 * [VC on 2020-12-03](./Meeting-2020-12-03)
 * [VC on 2020-09-01](./Meeting-2020-09-01)
 * [VC on 2020-05-04](./Meeting-2020-05-04)
