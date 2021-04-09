@@ -4,9 +4,9 @@
 
 ## Next VC 
 
-Scheduled time: April
+**Scheduled time: Apr 15. THU 14:00 UTC**
 
-* Please vote for next date:( https://doodle.com/poll/ui7dbs3sur2fw9gg )
+* Please vote for next date (closed):( https://doodle.com/poll/ui7dbs3sur2fw9gg )
 * Location: [GotoMeeting](https://global.gotomeeting.com/join/751237301)
 * Check your time zone: [World Clock Meeting Planer](https://www.timeanddate.com/worldclock/meeting.html)
 * News and Chat: [Communication](https://birdhouse.readthedocs.io/en/latest/communication.html)
